@@ -48,10 +48,6 @@ export default function SplashScreen({ onContinue }: SplashScreenProps) {
 
   useEffect(() => {
     setIndex(Math.floor(Math.random() * JYOTI_GREETINGS.length));
-    const interval = setInterval(() => {
-      setIndex((prev) => (prev + 1) % JYOTI_GREETINGS.length);
-    }, 4000);
-    return () => clearInterval(interval);
   }, []);
 
   const current = JYOTI_GREETINGS[index];
