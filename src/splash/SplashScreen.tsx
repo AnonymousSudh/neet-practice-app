@@ -48,6 +48,10 @@ export default function SplashScreen({ onContinue }: SplashScreenProps) {
 
   useEffect(() => {
     setIndex(Math.floor(Math.random() * JYOTI_GREETINGS.length));
+    const interval = setInterval(() => {
+      setIndex((prev) => (prev + 1) % JYOTI_GREETINGS.length);
+    }, 4000);
+    return () => clearInterval(interval);
   }, []);
 
   const current = JYOTI_GREETINGS[index];
@@ -57,10 +61,6 @@ export default function SplashScreen({ onContinue }: SplashScreenProps) {
     setTimeout(() => {
       onContinue();
     }, 350);
-  };
-
-  const nextGreeting = () => {
-    setIndex((prev) => (prev + 1) % JYOTI_GREETINGS.length);
   };
 
   return (
@@ -206,19 +206,12 @@ export default function SplashScreen({ onContinue }: SplashScreenProps) {
             {current.subtext}
           </p>
 
-          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div className="mt-8 flex items-center justify-center">
             <button
               onClick={handleEnter}
-              className={`w-full sm:w-auto px-7 py-3 rounded-xl font-bold text-sm shadow-lg transition transform hover:scale-105 cursor-pointer ${current.buttonClass}`}
+              className={`w-full sm:w-auto px-8 py-3 rounded-xl font-bold text-sm shadow-lg transition transform hover:scale-105 cursor-pointer ${current.buttonClass}`}
             >
               Start Practice 💖
-            </button>
-
-            <button
-              onClick={nextGreeting}
-              className="w-full sm:w-auto px-5 py-3 rounded-xl font-semibold text-sm bg-white/15 hover:bg-white/25 border border-white/30 text-white transition cursor-pointer"
-            >
-              Another Note ✨
             </button>
           </div>
         </div>
