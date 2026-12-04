@@ -18,13 +18,14 @@ export async function GET(
 ) {
   const { slug } = await context.params;
   const { searchParams } = new URL(request.url);
+  const section = searchParams.get('section') || 'Surgery_54_Chapters_JSON_PNG_Complete';
   const file = searchParams.get('file');
 
   if (!file) {
     return NextResponse.json({ error: 'Missing file parameter' }, { status: 400 });
   }
 
-  const imagePath = getChapterImagePath(decodeURIComponent(slug), file);
+  const imagePath = getChapterImagePath(decodeURIComponent(section), decodeURIComponent(slug), file);
   if (!imagePath) {
     return NextResponse.json({ error: 'Image not found' }, { status: 404 });
   }

@@ -2,22 +2,26 @@
 
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import type { ChapterData, OptionKey, QuizMode } from '@/types/quiz';
-import type { ChapterSummary } from '@/lib/chapters';
+import type { SectionSummary } from '@/lib/chapters';
 import SplashScreen from '@/splash/SplashScreen';
 
 interface QuizAppProps {
   initialData: ChapterData;
-  chapters?: ChapterSummary[];
-  initialSlug?: string;
+  sections?: SectionSummary[];
 }
 
 const OPTION_KEYS: OptionKey[] = ['A', 'B', 'C', 'D'];
 
-export default function QuizApp({ initialData, chapters = [], initialSlug }: QuizAppProps) {
+export default function QuizApp({ initialData, sections = [] }: QuizAppProps) {
   const [showSplash, setShowSplash] = useState(true);
-  const [view, setView] = useState<'home' | 'setup' | 'quiz'>(chapters.length > 0 ? 'home' : 'quiz');
+  const [view, setView] = useState<'sections' | 'chapters' | 'setup' | 'quiz'>(
+    sections.length > 0 ? 'sections' : 'quiz'
+  );
+  const [selectedSection, setSelectedSection] = useState<SectionSummary | null>(
+    sections[0] ?? null
+  );
   const [chapter, setChapter] = useState<ChapterData>(initialData);
-  const [activeSlug, setActiveSlug] = useState<string | undefined>(initialSlug);
+  const [activeSlug, setActiveSlug] = useState<string | undefined>(undefined);
   const [showChapterDrawer, setShowChapterDrawer] = useState(false);
   const [chapterSearch, setChapterSearch] = useState('');
   const [loadingChapter, setLoadingChapter] = useState(false);
@@ -71,11 +75,15 @@ export default function QuizApp({ initialData, chapters = [], initialSlug }: Qui
     if (newMode) setMode(newMode);
   }, [examMinutes]);
 
-  const handleSelectChapter = async (slug: string) => {
+  const chapters = selectedSection?.chapters ?? [];
+
+  const handleSelectChapter = async (sectionId: string, slug: string) => {
     setLoadingChapter(true);
     setUploadError(null);
     try {
-      const res = await fetch(`/api/chapters/${encodeURIComponent(slug)}`);
+      const res = await fetch(
+        `/api/chapters/${encodeURIComponent(slug)}?section=${encodeURIComponent(sectionId)}`
+      );
       if (!res.ok) throw new Error('Failed to load chapter');
       const data = (await res.json()) as ChapterData;
       setChapter(data);
@@ -177,7 +185,80 @@ export default function QuizApp({ initialData, chapters = [], initialSlug }: Qui
     setView('quiz');
   };
 
-  if (view === 'home' && chapters.length > 0) {
+  if (view === 'sections' && sections.length > 0) {
+    return (
+      <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col overflow-x-hidden">
+        {showSplash && <SplashScreen onContinue={() => setShowSplash(false)} />}
+
+        <header className="sticky top-0 z-20 bg-white border-b border-slate-200 shadow-xs">
+          <div className="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h1 className="text-xl font-bold text-slate-900 tracking-tight">
+                NEET PG Test Series
+              </h1>
+              <p className="text-xs text-slate-500">
+                {sections.length} {sections.length === 1 ? 'Section' : 'Sections'} • Choose a section to start
+              </p>
+            </div>
+
+            <div className="flex items-center gap-2">
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept=".json,application/json"
+                className="hidden"
+                onChange={(e) => {
+                  const file = e.target.files?.[0];
+                  if (file) {
+                    handleFileUpload(file);
+                    setView('setup');
+                  }
+                  e.target.value = '';
+                }}
+              />
+              <button
+                onClick={() => fileInputRef.current?.click()}
+                className="px-3.5 py-2 text-xs font-medium rounded-lg border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 transition cursor-pointer"
+              >
+                Load Custom JSON
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main className="max-w-6xl mx-auto w-full px-4 py-6 flex-1">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {sections.map((sec) => (
+              <button
+                key={sec.id}
+                onClick={() => {
+                  setSelectedSection(sec);
+                  setChapterSearch('');
+                  setView('chapters');
+                }}
+                className="text-left bg-white rounded-2xl border border-slate-200 p-6 shadow-xs hover:border-indigo-400 hover:shadow-md transition flex flex-col justify-between gap-4 cursor-pointer"
+              >
+                <div>
+                  <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                    Section
+                  </span>
+                  <h2 className="mt-3 text-xl font-bold text-slate-900">{sec.name}</h2>
+                </div>
+                <div className="flex items-center justify-between pt-3 border-t border-slate-100 text-xs text-slate-500">
+                  <span className="font-semibold text-slate-700">
+                    {sec.chapterCount} Chapters
+                  </span>
+                  <span className="text-indigo-600 font-semibold">Open →</span>
+                </div>
+              </button>
+            ))}
+          </div>
+        </main>
+      </div>
+    );
+  }
+
+  if (view === 'chapters' && chapters.length > 0) {
     const filteredChapters = chapters.filter(
       (c) =>
         c.chapter_name.toLowerCase().includes(chapterSearch.toLowerCase()) ||
@@ -190,13 +271,21 @@ export default function QuizApp({ initialData, chapters = [], initialSlug }: Qui
 
         <header className="sticky top-0 z-20 bg-white border-b border-slate-200 shadow-xs">
           <div className="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <h1 className="text-xl font-bold text-slate-900 tracking-tight">
-                Surgery Test Series
-              </h1>
-              <p className="text-xs text-slate-500">
-                {chapters.length} Chapters • Select a chapter to begin
-              </p>
+            <div className="flex items-center gap-3">
+              <button
+                onClick={() => setView('sections')}
+                className="px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 transition cursor-pointer"
+              >
+                ← Sections
+              </button>
+              <div>
+                <h1 className="text-xl font-bold text-slate-900 tracking-tight">
+                  {selectedSection?.name ?? 'Test Series'}
+                </h1>
+                <p className="text-xs text-slate-500">
+                  {chapters.length} Chapters • Select a chapter to begin
+                </p>
+              </div>
             </div>
 
             <div className="flex items-center gap-2">
@@ -240,7 +329,7 @@ export default function QuizApp({ initialData, chapters = [], initialSlug }: Qui
               <button
                 key={c.slug}
                 disabled={loadingChapter}
-                onClick={() => handleSelectChapter(c.slug)}
+                onClick={() => handleSelectChapter(c.section, c.slug)}
                 className="text-left bg-white rounded-2xl border border-slate-200 p-5 shadow-xs hover:border-indigo-400 hover:shadow-md transition flex flex-col justify-between gap-3 cursor-pointer"
               >
                 <div>
@@ -273,7 +362,7 @@ export default function QuizApp({ initialData, chapters = [], initialSlug }: Qui
         <div className="max-w-lg w-full bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
           {chapters.length > 0 && (
             <button
-              onClick={() => setView('home')}
+              onClick={() => setView('chapters')}
               className="text-xs font-semibold text-indigo-600 hover:underline mb-4 cursor-pointer"
             >
               ← Back to All Chapters
@@ -420,7 +509,7 @@ export default function QuizApp({ initialData, chapters = [], initialSlug }: Qui
             {/* Test Series Chapters */}
             {chapters.length > 0 && (
               <button
-                onClick={() => setView('home')}
+                onClick={() => setView('chapters')}
                 className="px-3 py-1.5 text-xs font-medium rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 transition cursor-pointer"
               >
                 ← Chapters
@@ -841,7 +930,7 @@ export default function QuizApp({ initialData, chapters = [], initialSlug }: Qui
                     <button
                       key={c.slug}
                       disabled={loadingChapter}
-                      onClick={() => handleSelectChapter(c.slug)}
+                      onClick={() => handleSelectChapter(c.section, c.slug)}
                       className={`w-full text-left p-3 rounded-xl border transition flex items-center justify-between gap-3 cursor-pointer ${
                         isActive
                           ? 'bg-indigo-50 border-indigo-300 text-indigo-900'
