@@ -1,0 +1,80 @@
+{
+  "chapter_id": 8,
+  "chapter_name": "Carcinoma Breast - Risk Factors and Types",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which inherited gene is associated with a substantially increased risk of breast cancer?",
+      "options": {
+        "A": "CFTR",
+        "B": "HBB",
+        "C": "DMD",
+        "D": "BRCA1"
+      },
+      "correct_answer": "D",
+      "explanation": "Pathogenic variants in BRCA1 can increase susceptibility to breast and other cancers.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is ductal carcinoma in situ?",
+      "options": {
+        "A": "Neoplastic ductal epithelial cells confined by the basement membrane",
+        "B": "A cyst containing only clear fluid",
+        "C": "A metastasis from bone",
+        "D": "Benign infection of a duct"
+      },
+      "correct_answer": "A",
+      "explanation": "DCIS is a noninvasive epithelial malignancy confined to breast ducts.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which type of breast carcinoma is associated with loss of E-cadherin expression?",
+      "options": {
+        "A": "Simple cyst",
+        "B": "Fibroadenoma",
+        "C": "Fat necrosis",
+        "D": "Invasive lobular carcinoma"
+      },
+      "correct_answer": "D",
+      "explanation": "Loss of E-cadherin is a characteristic finding in many lobular carcinomas.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which receptor is assessed to help predict response to endocrine therapy in breast cancer?",
+      "options": {
+        "A": "Estrogen receptor",
+        "B": "Insulin receptor alone",
+        "C": "Acetylcholine receptor",
+        "D": "Histamine receptor"
+      },
+      "correct_answer": "A",
+      "explanation": "Estrogen receptor status helps guide selection of endocrine therapy.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does triple-negative breast cancer lack by definition?",
+      "options": {
+        "A": "All epithelial markers",
+        "B": "All blood vessels",
+        "C": "ER, PR and HER2 expression by clinical testing criteria",
+        "D": "All nuclear DNA"
+      },
+      "correct_answer": "C",
+      "explanation": "Triple-negative breast cancer is classified by negative ER, PR and HER2 status.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

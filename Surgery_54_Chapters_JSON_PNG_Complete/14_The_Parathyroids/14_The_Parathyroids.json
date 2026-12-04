@@ -1,0 +1,80 @@
+{
+  "chapter_id": 14,
+  "chapter_name": "The Parathyroids",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which hormone is produced by parathyroid chief cells?",
+      "options": {
+        "A": "Thyroxine",
+        "B": "Insulin",
+        "C": "Parathyroid hormone",
+        "D": "Cortisol"
+      },
+      "correct_answer": "C",
+      "explanation": "PTH plays a central role in calcium and phosphate regulation.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is a typical biochemical finding in primary hyperparathyroidism?",
+      "options": {
+        "A": "Low calcium with absent PTH in every case",
+        "B": "High sodium with low aldosterone",
+        "C": "Low glucose with high insulin",
+        "D": "Elevated calcium with inappropriately elevated or normal PTH"
+      },
+      "correct_answer": "D",
+      "explanation": "Autonomous PTH secretion commonly causes hypercalcemia.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is a common cause of secondary hyperparathyroidism?",
+      "options": {
+        "A": "Pneumothorax",
+        "B": "Chronic kidney disease",
+        "C": "Acute appendicitis",
+        "D": "Simple skin cyst"
+      },
+      "correct_answer": "B",
+      "explanation": "Chronic kidney disease can disturb phosphate and vitamin D metabolism, stimulating PTH secretion.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which vitamin helps regulate intestinal calcium absorption?",
+      "options": {
+        "A": "Vitamin C",
+        "B": "Vitamin K alone",
+        "C": "Vitamin B12",
+        "D": "Vitamin D"
+      },
+      "correct_answer": "D",
+      "explanation": "Active vitamin D promotes intestinal calcium absorption.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which electrolyte abnormality may follow loss of parathyroid function?",
+      "options": {
+        "A": "Hypernatremia",
+        "B": "Hyperkalemia in every case",
+        "C": "Hypocalcemia",
+        "D": "Hypermagnesemia in every case"
+      },
+      "correct_answer": "C",
+      "explanation": "Reduced PTH can impair calcium homeostasis and cause low serum calcium.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

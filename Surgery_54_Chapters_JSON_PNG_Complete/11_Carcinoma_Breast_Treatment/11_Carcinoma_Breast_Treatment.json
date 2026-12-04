@@ -1,0 +1,80 @@
+{
+  "chapter_id": 11,
+  "chapter_name": "Carcinoma Breast - Treatment",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the general goal of breast-conserving surgery?",
+      "options": {
+        "A": "Remove the tumor while retaining as much breast tissue as appropriate",
+        "B": "Eliminate the need for pathology",
+        "C": "Remove all lymph nodes in the body",
+        "D": "Prevent all future infections"
+      },
+      "correct_answer": "A",
+      "explanation": "Breast-conserving surgery aims for local tumor removal while preserving breast tissue.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is adjuvant therapy?",
+      "options": {
+        "A": "A benign histological finding",
+        "B": "Treatment given only before diagnosis",
+        "C": "Treatment given after the primary treatment to reduce recurrence risk",
+        "D": "A screening imaging method"
+      },
+      "correct_answer": "C",
+      "explanation": "Adjuvant systemic or local therapy may reduce the risk of recurrence after primary treatment.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is neoadjuvant therapy?",
+      "options": {
+        "A": "Treatment given before the definitive local treatment",
+        "B": "Treatment performed only after recurrence",
+        "C": "A type of imaging contrast",
+        "D": "An inherited risk factor"
+      },
+      "correct_answer": "A",
+      "explanation": "Neoadjuvant therapy may reduce tumor burden before definitive surgery or other local treatment.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which receptor status is particularly relevant to HER2-targeted treatment?",
+      "options": {
+        "A": "HER2 status",
+        "B": "Muscarinic receptor status",
+        "C": "Blood group Rh status",
+        "D": "TSH receptor status"
+      },
+      "correct_answer": "A",
+      "explanation": "HER2-targeted treatment depends on assessment of HER2-related tumor biology.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is the purpose of sentinel lymph node assessment?",
+      "options": {
+        "A": "Determine the patient's blood group",
+        "B": "Measure lung capacity",
+        "C": "Diagnose every distant metastasis",
+        "D": "Evaluate the first draining regional nodes for tumor involvement"
+      },
+      "correct_answer": "D",
+      "explanation": "Sentinel nodes represent initial regional lymphatic drainage and can inform nodal staging.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

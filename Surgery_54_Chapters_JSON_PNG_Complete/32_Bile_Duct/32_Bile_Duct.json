@@ -1,0 +1,80 @@
+{
+  "chapter_id": 32,
+  "chapter_name": "Bile Duct",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which substance contributes to the yellow coloration seen in jaundice?",
+      "options": {
+        "A": "Bilirubin",
+        "B": "Creatinine",
+        "C": "Insulin",
+        "D": "Hemoglobin A1c"
+      },
+      "correct_answer": "A",
+      "explanation": "Bilirubin accumulation can produce yellow discoloration of tissues.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What does choledocholithiasis describe?",
+      "options": {
+        "A": "A splenic cyst",
+        "B": "Stones in the bladder",
+        "C": "Stones in the common bile duct",
+        "D": "A thyroid nodule"
+      },
+      "correct_answer": "C",
+      "explanation": "Choledocholithiasis is the presence of calculi in the common bile duct.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is cholangitis?",
+      "options": {
+        "A": "Inflammation of the appendix",
+        "B": "Inflammation of the bile ducts, often associated with infection",
+        "C": "Inflammation of the testis",
+        "D": "Inflammation of the colon"
+      },
+      "correct_answer": "B",
+      "explanation": "Cholangitis involves the biliary system and may occur in association with obstruction.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which laboratory enzyme commonly rises in a cholestatic pattern?",
+      "options": {
+        "A": "Amylase alone",
+        "B": "Creatine kinase",
+        "C": "Troponin",
+        "D": "Alkaline phosphatase"
+      },
+      "correct_answer": "D",
+      "explanation": "Alkaline phosphatase is commonly elevated in cholestatic disorders.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does MRCP primarily visualize?",
+      "options": {
+        "A": "Biliary and pancreatic ducts",
+        "B": "Retinal vessels",
+        "C": "Coronary arteries only",
+        "D": "The spinal cord only"
+      },
+      "correct_answer": "A",
+      "explanation": "Magnetic resonance cholangiopancreatography provides noninvasive ductal imaging.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

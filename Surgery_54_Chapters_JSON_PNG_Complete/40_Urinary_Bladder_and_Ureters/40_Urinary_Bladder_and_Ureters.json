@@ -1,0 +1,80 @@
+{
+  "chapter_id": 40,
+  "chapter_name": "Urinary Bladder and Ureters",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the muscular wall of the urinary bladder called?",
+      "options": {
+        "A": "Diaphragm",
+        "B": "Detrusor",
+        "C": "Myocardium",
+        "D": "Mesorectum"
+      },
+      "correct_answer": "B",
+      "explanation": "The detrusor is smooth muscle that contributes to bladder emptying.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which epithelium lines most of the urinary bladder?",
+      "options": {
+        "A": "Respiratory ciliated epithelium",
+        "B": "Urothelium",
+        "C": "Keratinized skin epithelium",
+        "D": "Simple columnar intestinal epithelium"
+      },
+      "correct_answer": "B",
+      "explanation": "Urothelium is specialized transitional epithelium adapted to urinary tract distension.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is cystitis?",
+      "options": {
+        "A": "Inflammation of the lung pleura",
+        "B": "Inflammation of the gallbladder",
+        "C": "Inflammation of the urinary bladder",
+        "D": "Inflammation of the liver"
+      },
+      "correct_answer": "C",
+      "explanation": "Cystitis describes bladder inflammation, often due to infection.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which malignancy accounts for most bladder cancers in many populations?",
+      "options": {
+        "A": "Urothelial carcinoma",
+        "B": "Hepatoblastoma",
+        "C": "Glioblastoma",
+        "D": "Osteosarcoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Most bladder malignancies in many settings originate from urothelial cells.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does vesicoureteral reflux describe?",
+      "options": {
+        "A": "Flow of air into the pleura",
+        "B": "Backward flow of urine from bladder toward the ureter",
+        "C": "Flow of bile into the liver",
+        "D": "Reflux of acid into the esophagus"
+      },
+      "correct_answer": "B",
+      "explanation": "Vesicoureteral reflux is retrograde urine movement from the bladder into the upper urinary tract.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

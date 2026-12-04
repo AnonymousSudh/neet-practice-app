@@ -1,0 +1,80 @@
+{
+  "chapter_id": 10,
+  "chapter_name": "Carcinoma Breast - Staging, Prognosis & Molecular Classification",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "In TNM staging, what does N represent?",
+      "options": {
+        "A": "Tumor grade",
+        "B": "Nuclear hormone concentration",
+        "C": "Nutritional status",
+        "D": "Regional lymph node involvement"
+      },
+      "correct_answer": "D",
+      "explanation": "The N category describes regional nodal disease.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What does M indicate in TNM classification?",
+      "options": {
+        "A": "Mitotic count",
+        "B": "Menstrual history",
+        "C": "Distant metastasis",
+        "D": "Mammographic density"
+      },
+      "correct_answer": "C",
+      "explanation": "The M category records whether distant metastatic disease is present.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does histological grade describe?",
+      "options": {
+        "A": "Microscopic characteristics related to tumor differentiation and proliferation",
+        "B": "Distance from hospital",
+        "C": "Patient height",
+        "D": "Tumor location alone"
+      },
+      "correct_answer": "A",
+      "explanation": "Grade reflects microscopic tumor features and differs from anatomical stage.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which protein is amplified or overexpressed in a subset of breast cancers?",
+      "options": {
+        "A": "Albumin",
+        "B": "Myoglobin",
+        "C": "HER2",
+        "D": "Amylase"
+      },
+      "correct_answer": "C",
+      "explanation": "HER2 status defines an important biological and treatment-related subgroup.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which biomarker is commonly used as an indicator of cellular proliferation?",
+      "options": {
+        "A": "Ki-67",
+        "B": "Bilirubin",
+        "C": "Creatinine",
+        "D": "Sodium"
+      },
+      "correct_answer": "A",
+      "explanation": "Ki-67 is expressed in proliferating cells and can help characterize tumor biology.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

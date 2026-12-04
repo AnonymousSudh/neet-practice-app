@@ -1,0 +1,80 @@
+{
+  "chapter_id": 54,
+  "chapter_name": "Skin Malignancies",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which skin malignancy originates from melanocytes?",
+      "options": {
+        "A": "Melanoma",
+        "B": "Squamous cell carcinoma",
+        "C": "Dermatofibroma",
+        "D": "Basal cell carcinoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Melanoma is a malignancy of pigment-producing melanocytes.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which skin cancer commonly has locally invasive behavior but rarely metastasizes?",
+      "options": {
+        "A": "Basal cell carcinoma",
+        "B": "Melanoma",
+        "C": "Cutaneous lymphoma",
+        "D": "Merkel cell carcinoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Basal cell carcinoma is usually locally invasive with a low rate of distant spread.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which skin malignancy arises from squamous keratinocytes?",
+      "options": {
+        "A": "Melanoma",
+        "B": "Squamous cell carcinoma",
+        "C": "Neuroblastoma",
+        "D": "Hepatoblastoma"
+      },
+      "correct_answer": "B",
+      "explanation": "Cutaneous squamous cell carcinoma arises from epidermal keratinocytes.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which environmental exposure is an established risk factor for several skin cancers?",
+      "options": {
+        "A": "Normal room lighting alone",
+        "B": "Ordinary sound waves",
+        "C": "Gravity",
+        "D": "Ultraviolet radiation"
+      },
+      "correct_answer": "D",
+      "explanation": "UV radiation can damage cellular DNA and contributes to skin cancer development.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does Breslow thickness measure in melanoma?",
+      "options": {
+        "A": "Serum bilirubin level",
+        "B": "Number of fingers involved",
+        "C": "Vertical depth of tumor invasion",
+        "D": "Skin surface temperature"
+      },
+      "correct_answer": "C",
+      "explanation": "Breslow thickness measures tumor depth and is important in melanoma assessment.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

@@ -1,0 +1,80 @@
+{
+  "chapter_id": 25,
+  "chapter_name": "Rectum",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What anatomical segment lies immediately proximal to the anal canal?",
+      "options": {
+        "A": "Duodenum",
+        "B": "Rectum",
+        "C": "Jejunum",
+        "D": "Cecum"
+      },
+      "correct_answer": "B",
+      "explanation": "The rectum forms the distal large bowel above the anal canal.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is the mesorectum?",
+      "options": {
+        "A": "The renal capsule",
+        "B": "Fatty tissue surrounding the rectum containing vessels and lymphatic structures",
+        "C": "The gastric mucosa",
+        "D": "The external anal sphincter"
+      },
+      "correct_answer": "B",
+      "explanation": "The mesorectum contains supporting tissue and lymphovascular structures important in rectal cancer staging.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which imaging modality is commonly used to assess local rectal cancer anatomy?",
+      "options": {
+        "A": "Pelvic MRI",
+        "B": "Chest radiograph alone",
+        "C": "Thyroid ultrasound",
+        "D": "Electrocardiography"
+      },
+      "correct_answer": "A",
+      "explanation": "Pelvic MRI provides detailed soft tissue assessment of the rectum and adjacent structures.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What does tenesmus mean?",
+      "options": {
+        "A": "Loss of hearing",
+        "B": "Pain on swallowing",
+        "C": "Excessive thirst",
+        "D": "A persistent sensation of needing to pass stool"
+      },
+      "correct_answer": "D",
+      "explanation": "Tenesmus can occur when rectal pathology produces an urge despite incomplete or absent evacuation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does rectal prolapse refer to?",
+      "options": {
+        "A": "Inflammation of a joint",
+        "B": "Protrusion of rectal tissue beyond its normal position",
+        "C": "Dilation of the esophagus",
+        "D": "Twisting of the spermatic cord"
+      },
+      "correct_answer": "B",
+      "explanation": "Rectal prolapse is displacement of the rectum, sometimes through the anal opening.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

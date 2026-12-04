@@ -1,0 +1,80 @@
+{
+  "chapter_id": 48,
+  "chapter_name": "Reconstructive Surgery",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is a skin graft?",
+      "options": {
+        "A": "A thyroid hormone supplement",
+        "B": "Transferred skin without its original independent blood supply",
+        "C": "A transplanted whole kidney",
+        "D": "A synthetic bone screw"
+      },
+      "correct_answer": "B",
+      "explanation": "A graft depends on the recipient site for development of a blood supply.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What distinguishes a tissue flap from a simple skin graft?",
+      "options": {
+        "A": "A flap is always made of plastic",
+        "B": "A flap contains only bone in every case",
+        "C": "A flap cannot contain skin",
+        "D": "A flap is transferred with a blood supply or vascular connection"
+      },
+      "correct_answer": "D",
+      "explanation": "Flaps retain or acquire vascular continuity, supporting survival of transferred tissue.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does a donor site mean?",
+      "options": {
+        "A": "The area from which tissue is obtained",
+        "B": "The laboratory where blood is analyzed",
+        "C": "The region receiving transplanted tissue only",
+        "D": "A type of scar"
+      },
+      "correct_answer": "A",
+      "explanation": "The donor site provides tissue used for reconstruction.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is one general objective of reconstructive surgery?",
+      "options": {
+        "A": "Prevent all future aging",
+        "B": "Replace all medical follow-up",
+        "C": "Alter inherited blood group",
+        "D": "Restore function and tissue coverage"
+      },
+      "correct_answer": "D",
+      "explanation": "Reconstruction can restore form, function and protective tissue coverage.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is tissue expansion in reconstruction intended to achieve?",
+      "options": {
+        "A": "Measure intracranial pressure",
+        "B": "Produce thyroid hormone",
+        "C": "Decrease red blood cell count",
+        "D": "Increase available local tissue for reconstruction"
+      },
+      "correct_answer": "D",
+      "explanation": "Tissue expansion can generate additional local tissue for reconstruction in appropriate settings.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

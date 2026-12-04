@@ -1,0 +1,80 @@
+{
+  "chapter_id": 12,
+  "chapter_name": "Benign Lesions of Thyroid",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is a goiter?",
+      "options": {
+        "A": "An absent parathyroid gland",
+        "B": "A malignant skin lesion",
+        "C": "Enlargement of the thyroid gland",
+        "D": "Inflammation of the appendix"
+      },
+      "correct_answer": "C",
+      "explanation": "Goiter is a descriptive term for thyroid enlargement and does not itself establish hormone function.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which hormone is secreted by the anterior pituitary to regulate thyroid function?",
+      "options": {
+        "A": "TSH",
+        "B": "Calcitonin",
+        "C": "Insulin",
+        "D": "Aldosterone"
+      },
+      "correct_answer": "A",
+      "explanation": "Thyroid-stimulating hormone acts on thyroid follicular cells.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which autoimmune condition commonly causes hyperthyroidism?",
+      "options": {
+        "A": "Addison disease",
+        "B": "Graves disease",
+        "C": "Type 1 diabetes alone",
+        "D": "Hashimoto thyroiditis in its usual chronic phase"
+      },
+      "correct_answer": "B",
+      "explanation": "Graves disease involves antibodies that stimulate the TSH receptor.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which autoimmune thyroid disease commonly leads to hypothyroidism?",
+      "options": {
+        "A": "Hashimoto thyroiditis",
+        "B": "Graves disease",
+        "C": "Cushing syndrome",
+        "D": "Primary hyperparathyroidism"
+      },
+      "correct_answer": "A",
+      "explanation": "Chronic autoimmune destruction of thyroid tissue may impair hormone production.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is a colloid nodule composed predominantly of?",
+      "options": {
+        "A": "Thyroid follicles and colloid",
+        "B": "Skeletal muscle fibers",
+        "C": "Hepatic bile ducts",
+        "D": "Bone marrow cells"
+      },
+      "correct_answer": "A",
+      "explanation": "Benign colloid nodules contain follicular structures with variable amounts of colloid.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

@@ -1,0 +1,385 @@
+{
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "chapter_name": "Fluids, Electrolytes & Nutrition",
+      "json_path": "01_Fluids_Electrolytes_Nutrition/01_Fluids_Electrolytes_Nutrition.json",
+      "questions": 23,
+      "png_images": 4
+    },
+    {
+      "chapter_id": 2,
+      "chapter_name": "Shock and Blood Transfusion",
+      "json_path": "02_Shock_and_Blood_Transfusion/02_Shock_and_Blood_Transfusion.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 3,
+      "chapter_name": "Instruments & Sutures",
+      "json_path": "03_Instruments_Sutures/03_Instruments_Sutures.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 4,
+      "chapter_name": "Paediatric Surgery",
+      "json_path": "04_Paediatric_Surgery/04_Paediatric_Surgery.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 5,
+      "chapter_name": "Trauma - Scores, Investigations and Assessment",
+      "json_path": "05_Trauma_Scores_Investigations_and_Assessment/05_Trauma_Scores_Investigations_and_Assessment.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 6,
+      "chapter_name": "Trauma - Spinal, Thoracic and Abdominal Injuries",
+      "json_path": "06_Trauma_Spinal_Thoracic_and_Abdominal_Injuries/06_Trauma_Spinal_Thoracic_and_Abdominal_Injuries.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 7,
+      "chapter_name": "Breast - Anatomy, Congenital and Benign Diseases",
+      "json_path": "07_Breast_Anatomy_Congenital_and_Benign_Diseases/07_Breast_Anatomy_Congenital_and_Benign_Diseases.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 8,
+      "chapter_name": "Carcinoma Breast - Risk Factors and Types",
+      "json_path": "08_Carcinoma_Breast_Risk_Factors_and_Types/08_Carcinoma_Breast_Risk_Factors_and_Types.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 9,
+      "chapter_name": "Investigations in Breast diseases",
+      "json_path": "09_Investigations_in_Breast_diseases/09_Investigations_in_Breast_diseases.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 10,
+      "chapter_name": "Carcinoma Breast - Staging, Prognosis & Molecular Classification",
+      "json_path": "10_Carcinoma_Breast_Staging_Prognosis_Molecular_Classification/10_Carcinoma_Breast_Staging_Prognosis_Molecular_Classification.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 11,
+      "chapter_name": "Carcinoma Breast - Treatment",
+      "json_path": "11_Carcinoma_Breast_Treatment/11_Carcinoma_Breast_Treatment.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 12,
+      "chapter_name": "Benign Lesions of Thyroid",
+      "json_path": "12_Benign_Lesions_of_Thyroid/12_Benign_Lesions_of_Thyroid.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 13,
+      "chapter_name": "Thyroid Malignancies",
+      "json_path": "13_Thyroid_Malignancies/13_Thyroid_Malignancies.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 14,
+      "chapter_name": "The Parathyroids",
+      "json_path": "14_The_Parathyroids/14_The_Parathyroids.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 15,
+      "chapter_name": "The Adrenals",
+      "json_path": "15_The_Adrenals/15_The_Adrenals.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 16,
+      "chapter_name": "Esophagus - Congenital, Motility & Inflammatory Diseases",
+      "json_path": "16_Esophagus_Congenital_Motility_Inflammatory_Diseases/16_Esophagus_Congenital_Motility_Inflammatory_Diseases.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 17,
+      "chapter_name": "Esophagus - GERD & Carcinoma",
+      "json_path": "17_Esophagus_GERD_Carcinoma/17_Esophagus_GERD_Carcinoma.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 18,
+      "chapter_name": "Stomach and Duodenum",
+      "json_path": "18_Stomach_and_Duodenum/18_Stomach_and_Duodenum.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 19,
+      "chapter_name": "Carcinoma Stomach",
+      "json_path": "19_Carcinoma_Stomach/19_Carcinoma_Stomach.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 20,
+      "chapter_name": "Metabolic & Bariatric Surgery",
+      "json_path": "20_Metabolic_Bariatric_Surgery/20_Metabolic_Bariatric_Surgery.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 21,
+      "chapter_name": "Small Intestine",
+      "json_path": "21_Small_Intestine/21_Small_Intestine.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 22,
+      "chapter_name": "Large Intestine",
+      "json_path": "22_Large_Intestine/22_Large_Intestine.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 23,
+      "chapter_name": "Appendix",
+      "json_path": "23_Appendix/23_Appendix.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 24,
+      "chapter_name": "Polyps and Colorectal Carcinoma",
+      "json_path": "24_Polyps_and_Colorectal_Carcinoma/24_Polyps_and_Colorectal_Carcinoma.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 25,
+      "chapter_name": "Rectum",
+      "json_path": "25_Rectum/25_Rectum.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 26,
+      "chapter_name": "Anus and Anal Canal",
+      "json_path": "26_Anus_and_Anal_Canal/26_Anus_and_Anal_Canal.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 27,
+      "chapter_name": "Hernia",
+      "json_path": "27_Hernia/27_Hernia.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 28,
+      "chapter_name": "Benign Conditions of Liver",
+      "json_path": "28_Benign_Conditions_of_Liver/28_Benign_Conditions_of_Liver.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 29,
+      "chapter_name": "Benign Tumors of Liver",
+      "json_path": "29_Benign_Tumors_of_Liver/29_Benign_Tumors_of_Liver.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 30,
+      "chapter_name": "Malignant Tumors of Liver",
+      "json_path": "30_Malignant_Tumors_of_Liver/30_Malignant_Tumors_of_Liver.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 31,
+      "chapter_name": "Gall Bladder",
+      "json_path": "31_Gall_Bladder/31_Gall_Bladder.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 32,
+      "chapter_name": "Bile Duct",
+      "json_path": "32_Bile_Duct/32_Bile_Duct.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 33,
+      "chapter_name": "Spleen",
+      "json_path": "33_Spleen/33_Spleen.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 34,
+      "chapter_name": "Endocrine Pancreas",
+      "json_path": "34_Endocrine_Pancreas/34_Endocrine_Pancreas.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 35,
+      "chapter_name": "Congenital Anomalies and Acute Pancreatitis",
+      "json_path": "35_Congenital_Anomalies_and_Acute_Pancreatitis/35_Congenital_Anomalies_and_Acute_Pancreatitis.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 36,
+      "chapter_name": "Chronic Pancreatitis",
+      "json_path": "36_Chronic_Pancreatitis/36_Chronic_Pancreatitis.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 37,
+      "chapter_name": "Carcinoma Pancreas",
+      "json_path": "37_Carcinoma_Pancreas/37_Carcinoma_Pancreas.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 38,
+      "chapter_name": "Congenital Diseases of Kidney and Urinary Calculi",
+      "json_path": "38_Congenital_Diseases_of_Kidney_and_Urinary_Calculi/38_Congenital_Diseases_of_Kidney_and_Urinary_Calculi.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 39,
+      "chapter_name": "Infections and Tumors of Kidney",
+      "json_path": "39_Infections_and_Tumors_of_Kidney/39_Infections_and_Tumors_of_Kidney.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 40,
+      "chapter_name": "Urinary Bladder and Ureters",
+      "json_path": "40_Urinary_Bladder_and_Ureters/40_Urinary_Bladder_and_Ureters.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 41,
+      "chapter_name": "Prostate",
+      "json_path": "41_Prostate/41_Prostate.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 42,
+      "chapter_name": "Urethra and Penis",
+      "json_path": "42_Urethra_and_Penis/42_Urethra_and_Penis.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 43,
+      "chapter_name": "Testes and Scrotum",
+      "json_path": "43_Testes_and_Scrotum/43_Testes_and_Scrotum.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 44,
+      "chapter_name": "Head Injury",
+      "json_path": "44_Head_Injury/44_Head_Injury.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 45,
+      "chapter_name": "Oral Cavity & Salivary glands",
+      "json_path": "45_Oral_Cavity_Salivary_glands/45_Oral_Cavity_Salivary_glands.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 46,
+      "chapter_name": "Burns",
+      "json_path": "46_Burns/46_Burns.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 47,
+      "chapter_name": "Wound Healing, Tissue Repair & Scar",
+      "json_path": "47_Wound_Healing_Tissue_Repair_Scar/47_Wound_Healing_Tissue_Repair_Scar.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 48,
+      "chapter_name": "Reconstructive Surgery",
+      "json_path": "48_Reconstructive_Surgery/48_Reconstructive_Surgery.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 49,
+      "chapter_name": "Thorax & Lungs",
+      "json_path": "49_Thorax_Lungs/49_Thorax_Lungs.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 50,
+      "chapter_name": "Ischemic Arterial Diseases",
+      "json_path": "50_Ischemic_Arterial_Diseases/50_Ischemic_Arterial_Diseases.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 51,
+      "chapter_name": "Arterial Aneurysms, Dissections and Malformations",
+      "json_path": "51_Arterial_Aneurysms_Dissections_and_Malformations/51_Arterial_Aneurysms_Dissections_and_Malformations.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 52,
+      "chapter_name": "Venous Diseases",
+      "json_path": "52_Venous_Diseases/52_Venous_Diseases.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 53,
+      "chapter_name": "Lymphatic Diseases",
+      "json_path": "53_Lymphatic_Diseases/53_Lymphatic_Diseases.json",
+      "questions": 5,
+      "png_images": 1
+    },
+    {
+      "chapter_id": 54,
+      "chapter_name": "Skin Malignancies",
+      "json_path": "54_Skin_Malignancies/54_Skin_Malignancies.json",
+      "questions": 5,
+      "png_images": 1
+    }
+  ],
+  "total_chapters": 54,
+  "total_questions": 288,
+  "total_png_images": 57
+}

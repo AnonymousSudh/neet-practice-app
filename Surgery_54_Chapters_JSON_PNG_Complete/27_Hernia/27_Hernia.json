@@ -1,0 +1,80 @@
+{
+  "chapter_id": 27,
+  "chapter_name": "Hernia",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is a hernia?",
+      "options": {
+        "A": "A malignant blood cell",
+        "B": "Protrusion of tissue through a weakness or defect in its containing wall",
+        "C": "An intestinal infection",
+        "D": "A fractured rib"
+      },
+      "correct_answer": "B",
+      "explanation": "A hernia involves displacement of tissue beyond its usual anatomical boundary.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which inguinal hernia passes lateral to the inferior epigastric vessels?",
+      "options": {
+        "A": "Indirect inguinal hernia",
+        "B": "Umbilical hernia",
+        "C": "Incisional hernia",
+        "D": "Direct inguinal hernia"
+      },
+      "correct_answer": "A",
+      "explanation": "Indirect inguinal hernias enter the deep inguinal ring lateral to these vessels.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Where is a femoral hernia located relative to the inguinal ligament?",
+      "options": {
+        "A": "Inferior to it",
+        "B": "Above the diaphragm",
+        "C": "Inside the thoracic cavity",
+        "D": "Within the skull"
+      },
+      "correct_answer": "A",
+      "explanation": "Femoral hernias occur through the femoral canal below the inguinal ligament.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is an incisional hernia associated with?",
+      "options": {
+        "A": "A normal joint space",
+        "B": "An intact cranial suture",
+        "C": "A thyroid follicle",
+        "D": "A prior surgical incision in the abdominal wall"
+      },
+      "correct_answer": "D",
+      "explanation": "Incisional hernias develop through weaknesses at previous operative sites.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does a reducible hernia mean?",
+      "options": {
+        "A": "It has no anatomical defect",
+        "B": "Its contents can return to their usual anatomical compartment",
+        "C": "It is a type of infection",
+        "D": "Its contents are always malignant"
+      },
+      "correct_answer": "B",
+      "explanation": "Reducibility describes whether displaced contents can return to their original compartment.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

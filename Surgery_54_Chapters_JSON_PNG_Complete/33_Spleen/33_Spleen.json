@@ -1,0 +1,80 @@
+{
+  "chapter_id": 33,
+  "chapter_name": "Spleen",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which function is associated with the splenic red pulp?",
+      "options": {
+        "A": "Secretion of gastric acid",
+        "B": "Formation of urine",
+        "C": "Removal of aged or abnormal red blood cells",
+        "D": "Production of thyroid hormone"
+      },
+      "correct_answer": "C",
+      "explanation": "Red pulp filters circulating blood cells.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which splenic compartment participates prominently in adaptive immunity?",
+      "options": {
+        "A": "Renal cortex",
+        "B": "Adrenal medulla",
+        "C": "Hepatic lobule",
+        "D": "White pulp"
+      },
+      "correct_answer": "D",
+      "explanation": "White pulp contains organized lymphoid tissue.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does splenomegaly mean?",
+      "options": {
+        "A": "Dilation of the esophagus",
+        "B": "Enlargement of the spleen",
+        "C": "Inflammation of the bladder",
+        "D": "Absence of the thyroid"
+      },
+      "correct_answer": "B",
+      "explanation": "Splenomegaly is a descriptive term for an enlarged spleen.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What are Howell-Jolly bodies?",
+      "options": {
+        "A": "Bile crystals",
+        "B": "Calcium deposits in the pancreas",
+        "C": "Platelet nuclei",
+        "D": "Nuclear remnants in red blood cells"
+      },
+      "correct_answer": "D",
+      "explanation": "Howell-Jolly bodies can be seen with impaired splenic filtration.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Why is loss of splenic function clinically important?",
+      "options": {
+        "A": "It causes universal thyroid failure",
+        "B": "It increases susceptibility to certain infections",
+        "C": "It prevents all bacterial infections",
+        "D": "It eliminates the need for immunity"
+      },
+      "correct_answer": "B",
+      "explanation": "The spleen helps clear certain bloodstream pathogens, especially encapsulated bacteria.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

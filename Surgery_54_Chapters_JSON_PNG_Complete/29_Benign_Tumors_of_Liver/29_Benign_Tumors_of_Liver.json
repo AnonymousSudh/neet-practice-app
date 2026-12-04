@@ -1,0 +1,80 @@
+{
+  "chapter_id": 29,
+  "chapter_name": "Benign Tumors of Liver",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which benign liver lesion consists primarily of vascular channels?",
+      "options": {
+        "A": "Hepatoblastoma",
+        "B": "Hepatocellular carcinoma",
+        "C": "Cholangiocarcinoma",
+        "D": "Hepatic hemangioma"
+      },
+      "correct_answer": "D",
+      "explanation": "Hemangiomas are benign vascular lesions of the liver.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which benign hepatocellular lesion may contain a central scar?",
+      "options": {
+        "A": "Gallstone",
+        "B": "Focal nodular hyperplasia",
+        "C": "Splenic infarct",
+        "D": "Simple renal cyst"
+      },
+      "correct_answer": "B",
+      "explanation": "Focal nodular hyperplasia can have a characteristic central fibrous scar.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which benign liver tumor has recognized risks of hemorrhage and malignant transformation in certain subtypes?",
+      "options": {
+        "A": "Typical simple liver cyst",
+        "B": "Biliary sludge",
+        "C": "Typical small hemangioma",
+        "D": "Hepatocellular adenoma"
+      },
+      "correct_answer": "D",
+      "explanation": "Hepatocellular adenomas have variable risks depending on subtype and clinical features.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What does the term incidental liver lesion mean?",
+      "options": {
+        "A": "A lesion that cannot be imaged",
+        "B": "A lesion found during investigation for another reason",
+        "C": "A lesion proven malignant by definition",
+        "D": "A lesion always caused by infection"
+      },
+      "correct_answer": "B",
+      "explanation": "Incidental describes the circumstances of detection rather than the diagnosis.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is a typical simple hepatic cyst filled with?",
+      "options": {
+        "A": "Air in every case",
+        "B": "Fluid",
+        "C": "Skeletal muscle",
+        "D": "Compact bone"
+      },
+      "correct_answer": "B",
+      "explanation": "Simple hepatic cysts are fluid-filled lesions with a thin wall.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

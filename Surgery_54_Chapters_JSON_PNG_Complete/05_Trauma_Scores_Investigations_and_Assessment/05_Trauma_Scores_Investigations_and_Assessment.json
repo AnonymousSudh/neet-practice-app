@@ -1,0 +1,80 @@
+{
+  "chapter_id": 5,
+  "chapter_name": "Trauma - Scores, Investigations and Assessment",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which scale assesses eye opening, verbal response and motor response?",
+      "options": {
+        "A": "Glasgow Coma Scale",
+        "B": "Apgar score",
+        "C": "Wells score",
+        "D": "Child-Pugh score"
+      },
+      "correct_answer": "A",
+      "explanation": "The Glasgow Coma Scale summarizes these three aspects of consciousness.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What does FAST stand for in trauma assessment?",
+      "options": {
+        "A": "Fluid Assessment by Standard Tomography",
+        "B": "Functional Analysis of Surgical Tissues",
+        "C": "Focused Assessment with Sonography for Trauma",
+        "D": "First Aid Severity Test"
+      },
+      "correct_answer": "C",
+      "explanation": "FAST is a focused ultrasound examination used to identify certain collections of free fluid.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which imaging modality uses ionizing radiation and produces cross-sectional images?",
+      "options": {
+        "A": "Magnetic resonance imaging",
+        "B": "Electrocardiography",
+        "C": "Computed tomography",
+        "D": "Ultrasonography"
+      },
+      "correct_answer": "C",
+      "explanation": "CT uses X-rays and computer reconstruction to produce cross-sectional images.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What does the Injury Severity Score broadly describe?",
+      "options": {
+        "A": "Overall anatomical injury burden",
+        "B": "Long-term nutritional intake",
+        "C": "Baseline kidney filtration alone",
+        "D": "Blood group compatibility"
+      },
+      "correct_answer": "A",
+      "explanation": "ISS summarizes anatomical injury severity across body regions.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Why are repeated clinical assessments important following trauma?",
+      "options": {
+        "A": "A patient's condition can change after the initial assessment",
+        "B": "They replace all laboratory tests",
+        "C": "They make injury severity constant",
+        "D": "They eliminate all need for imaging"
+      },
+      "correct_answer": "A",
+      "explanation": "Evolving injuries or physiological changes may become apparent on reassessment.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

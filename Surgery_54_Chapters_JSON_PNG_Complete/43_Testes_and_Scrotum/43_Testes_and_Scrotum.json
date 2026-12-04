@@ -1,0 +1,80 @@
+{
+  "chapter_id": 43,
+  "chapter_name": "Testes and Scrotum",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which testicular cells produce testosterone?",
+      "options": {
+        "A": "Thyroid follicular cells",
+        "B": "Sertoli cells",
+        "C": "Leydig cells",
+        "D": "Pancreatic beta cells"
+      },
+      "correct_answer": "C",
+      "explanation": "Leydig cells synthesize testosterone in response to luteinizing hormone.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which testicular cells support developing germ cells?",
+      "options": {
+        "A": "Hepatocytes",
+        "B": "Leydig cells",
+        "C": "Sertoli cells",
+        "D": "Osteocytes"
+      },
+      "correct_answer": "C",
+      "explanation": "Sertoli cells provide support within seminiferous tubules.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is a hydrocele?",
+      "options": {
+        "A": "A stone in the bladder",
+        "B": "An abdominal wall defect",
+        "C": "Fluid collection around the testis within the tunica vaginalis",
+        "D": "A thyroid cyst"
+      },
+      "correct_answer": "C",
+      "explanation": "A hydrocele is an accumulation of fluid in the scrotal sac around the testis.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is a varicocele?",
+      "options": {
+        "A": "A stone in the kidney",
+        "B": "Dilation of veins of the pampiniform plexus",
+        "C": "Inflammation of the appendix",
+        "D": "An arterial aneurysm of the aorta"
+      },
+      "correct_answer": "B",
+      "explanation": "Varicocele refers to dilated veins within the spermatic cord venous plexus.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which testicular malignancy is classified as a germ cell tumor?",
+      "options": {
+        "A": "Hepatoblastoma",
+        "B": "Basal cell carcinoma",
+        "C": "Seminoma",
+        "D": "Glioblastoma"
+      },
+      "correct_answer": "C",
+      "explanation": "Seminoma is a major category of testicular germ cell tumor.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

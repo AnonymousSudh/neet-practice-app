@@ -1,0 +1,80 @@
+{
+  "chapter_id": 13,
+  "chapter_name": "Thyroid Malignancies",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which thyroid cancer originates from parafollicular C cells?",
+      "options": {
+        "A": "Medullary thyroid carcinoma",
+        "B": "Follicular thyroid carcinoma",
+        "C": "Papillary thyroid carcinoma",
+        "D": "Thyroid lymphoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Medullary carcinoma arises from calcitonin-producing C cells.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which serum marker is particularly associated with medullary thyroid carcinoma?",
+      "options": {
+        "A": "Amylase",
+        "B": "Troponin",
+        "C": "Calcitonin",
+        "D": "Creatine kinase"
+      },
+      "correct_answer": "C",
+      "explanation": "Calcitonin is produced by thyroid C cells and is useful in medullary carcinoma evaluation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which thyroid malignancy classically exhibits nuclear grooves and characteristic nuclear clearing?",
+      "options": {
+        "A": "Papillary thyroid carcinoma",
+        "B": "Thyroid lymphoma",
+        "C": "Medullary thyroid carcinoma",
+        "D": "Anaplastic thyroid carcinoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Papillary carcinoma is recognized by a distinctive combination of nuclear features.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which histological feature helps distinguish follicular carcinoma from follicular adenoma?",
+      "options": {
+        "A": "A smooth external surface alone",
+        "B": "Capsular or vascular invasion",
+        "C": "Colloid in a follicle",
+        "D": "Presence of normal follicular cells alone"
+      },
+      "correct_answer": "B",
+      "explanation": "Demonstration of invasion is central to diagnosing follicular carcinoma.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which thyroid carcinoma is typically highly aggressive and poorly differentiated?",
+      "options": {
+        "A": "Anaplastic thyroid carcinoma",
+        "B": "Follicular adenoma",
+        "C": "Colloid nodule",
+        "D": "Papillary microcarcinoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Anaplastic thyroid carcinoma is an aggressive undifferentiated malignancy.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

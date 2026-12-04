@@ -1,0 +1,80 @@
+{
+  "chapter_id": 35,
+  "chapter_name": "Congenital Anomalies and Acute Pancreatitis",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is annular pancreas?",
+      "options": {
+        "A": "A narrowed ureter",
+        "B": "A thyroid cyst",
+        "C": "Pancreatic tissue encircling part of the duodenum",
+        "D": "A missing spleen"
+      },
+      "correct_answer": "C",
+      "explanation": "Annular pancreas is a developmental anomaly that may cause duodenal obstruction.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which enzyme is commonly measured in suspected acute pancreatitis?",
+      "options": {
+        "A": "Lipase",
+        "B": "Creatine kinase",
+        "C": "Troponin",
+        "D": "TSH"
+      },
+      "correct_answer": "A",
+      "explanation": "Serum lipase is an important diagnostic laboratory marker in acute pancreatitis.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which is a recognized cause of acute pancreatitis?",
+      "options": {
+        "A": "Otitis externa",
+        "B": "Gallstones",
+        "C": "Simple myopia",
+        "D": "Isolated ankle sprain"
+      },
+      "correct_answer": "B",
+      "explanation": "Gallstones can obstruct pancreatic drainage and contribute to pancreatic inflammation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What does pancreatic necrosis describe?",
+      "options": {
+        "A": "Normal islet cell activity",
+        "B": "A benign skin lesion",
+        "C": "A normal bile duct",
+        "D": "Nonviable pancreatic tissue"
+      },
+      "correct_answer": "D",
+      "explanation": "Necrosis refers to tissue death and can complicate severe pancreatitis.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does pancreas divisum involve?",
+      "options": {
+        "A": "Incomplete fusion of embryonic pancreatic duct systems",
+        "B": "A dilated urethra",
+        "C": "Complete absence of all endocrine cells",
+        "D": "A fused kidney"
+      },
+      "correct_answer": "A",
+      "explanation": "Pancreas divisum is a congenital variation of pancreatic duct anatomy.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

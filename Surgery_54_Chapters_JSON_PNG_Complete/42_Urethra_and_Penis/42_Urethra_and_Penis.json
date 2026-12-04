@@ -1,0 +1,80 @@
+{
+  "chapter_id": 42,
+  "chapter_name": "Urethra and Penis",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the principal urinary function of the urethra?",
+      "options": {
+        "A": "Conduct urine from kidney to bladder",
+        "B": "Conduct urine from the bladder to the exterior",
+        "C": "Produce urine",
+        "D": "Store bile"
+      },
+      "correct_answer": "B",
+      "explanation": "The urethra forms the final passage for urine leaving the urinary tract.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What does urethral stricture describe?",
+      "options": {
+        "A": "Abnormal narrowing of the urethral lumen",
+        "B": "A congenital liver cyst",
+        "C": "A narrowed esophagus only",
+        "D": "Enlargement of the spleen"
+      },
+      "correct_answer": "A",
+      "explanation": "A urethral stricture restricts the urinary passage through scar-related or other narrowing.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is hypospadias?",
+      "options": {
+        "A": "A gallbladder defect",
+        "B": "A congenital kidney fusion",
+        "C": "A congenital variation in which the urethral opening is on the underside of the penis",
+        "D": "A thyroid hormone disorder"
+      },
+      "correct_answer": "C",
+      "explanation": "Hypospadias is a developmental variation of urethral opening position.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which epithelial malignancy is the most common histological type of penile cancer?",
+      "options": {
+        "A": "Hepatocellular carcinoma",
+        "B": "Glioblastoma",
+        "C": "Squamous cell carcinoma",
+        "D": "Osteosarcoma"
+      },
+      "correct_answer": "C",
+      "explanation": "Penile malignancies most commonly arise from squamous epithelium.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is phimosis?",
+      "options": {
+        "A": "A stone in the ureter",
+        "B": "A testicular tumor",
+        "C": "A urinary tract infection by definition",
+        "D": "Inability to retract the foreskin fully over the glans"
+      },
+      "correct_answer": "D",
+      "explanation": "Phimosis describes restricted foreskin retractability, which can be normal at younger ages or pathological in some contexts.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

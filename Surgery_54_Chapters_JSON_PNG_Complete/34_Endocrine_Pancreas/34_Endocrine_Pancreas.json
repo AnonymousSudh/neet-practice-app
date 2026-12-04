@@ -1,0 +1,80 @@
+{
+  "chapter_id": 34,
+  "chapter_name": "Endocrine Pancreas",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which pancreatic cells secrete insulin?",
+      "options": {
+        "A": "Beta cells",
+        "B": "Delta cells",
+        "C": "Alpha cells",
+        "D": "Acinar cells"
+      },
+      "correct_answer": "A",
+      "explanation": "Beta cells of the islets produce insulin.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which pancreatic hormone is produced primarily by alpha cells?",
+      "options": {
+        "A": "Glucagon",
+        "B": "Thyroxine",
+        "C": "Insulin",
+        "D": "Cortisol"
+      },
+      "correct_answer": "A",
+      "explanation": "Glucagon helps regulate blood glucose, particularly during fasting.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which functional pancreatic neuroendocrine tumor produces excess insulin?",
+      "options": {
+        "A": "Gastrinoma",
+        "B": "VIPoma",
+        "C": "Glucagonoma",
+        "D": "Insulinoma"
+      },
+      "correct_answer": "D",
+      "explanation": "Insulinoma is associated with inappropriate insulin secretion and hypoglycemia.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which functional neuroendocrine tumor produces gastrin?",
+      "options": {
+        "A": "Glucagonoma",
+        "B": "Insulinoma",
+        "C": "Gastrinoma",
+        "D": "Somatostatinoma"
+      },
+      "correct_answer": "C",
+      "explanation": "Gastrinomas produce gastrin and may be associated with acid-related disease.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which hormone is secreted by pancreatic delta cells?",
+      "options": {
+        "A": "Parathyroid hormone",
+        "B": "Epinephrine",
+        "C": "Somatostatin",
+        "D": "Aldosterone"
+      },
+      "correct_answer": "C",
+      "explanation": "Somatostatin modulates secretion of several gastrointestinal and pancreatic hormones.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

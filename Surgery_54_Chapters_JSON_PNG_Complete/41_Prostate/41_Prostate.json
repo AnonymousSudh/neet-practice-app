@@ -1,0 +1,80 @@
+{
+  "chapter_id": 41,
+  "chapter_name": "Prostate",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which prostate zone is commonly involved in benign prostatic hyperplasia?",
+      "options": {
+        "A": "Adrenal cortex",
+        "B": "Renal medulla",
+        "C": "Transition zone",
+        "D": "Peripheral zone exclusively"
+      },
+      "correct_answer": "C",
+      "explanation": "Benign prostatic hyperplasia commonly develops in the transition zone.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which prostate zone is a common origin of adenocarcinoma?",
+      "options": {
+        "A": "Peripheral zone",
+        "B": "Bladder trigone",
+        "C": "Seminal vesicle epithelium",
+        "D": "Central zone exclusively"
+      },
+      "correct_answer": "A",
+      "explanation": "Many prostate cancers originate in the peripheral zone.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does PSA stand for?",
+      "options": {
+        "A": "Pancreatic secretion assay",
+        "B": "Peripheral sodium activity",
+        "C": "Prostate-specific antigen",
+        "D": "Pulmonary systolic amplitude"
+      },
+      "correct_answer": "C",
+      "explanation": "PSA is a protein produced by prostate tissue, and its level can change in benign and malignant conditions.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is prostatitis?",
+      "options": {
+        "A": "Inflammation of the pancreas",
+        "B": "Inflammation of the spleen",
+        "C": "Inflammation of the ureter",
+        "D": "Inflammation of the prostate"
+      },
+      "correct_answer": "D",
+      "explanation": "Prostatitis encompasses inflammatory conditions of the prostate, some related to infection.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which structure passes through the prostate?",
+      "options": {
+        "A": "Left main bronchus",
+        "B": "Common bile duct",
+        "C": "Thoracic duct",
+        "D": "Prostatic urethra"
+      },
+      "correct_answer": "D",
+      "explanation": "The prostatic urethra traverses the prostate between the bladder and distal urethra.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

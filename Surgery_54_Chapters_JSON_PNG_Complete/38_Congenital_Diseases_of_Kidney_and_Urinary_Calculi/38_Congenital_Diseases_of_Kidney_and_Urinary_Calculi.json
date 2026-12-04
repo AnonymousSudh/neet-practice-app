@@ -1,0 +1,80 @@
+{
+  "chapter_id": 38,
+  "chapter_name": "Congenital Diseases of Kidney and Urinary Calculi",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is a horseshoe kidney?",
+      "options": {
+        "A": "Fusion anomaly involving the kidneys, usually at their lower poles",
+        "B": "A congenital heart defect",
+        "C": "An absent bladder",
+        "D": "A stone shaped like a kidney"
+      },
+      "correct_answer": "A",
+      "explanation": "Horseshoe kidney results from fusion of renal tissue during development.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which mineral composition is common in urinary calculi?",
+      "options": {
+        "A": "Glycogen",
+        "B": "Sodium chloride alone",
+        "C": "Hemoglobin",
+        "D": "Calcium oxalate"
+      },
+      "correct_answer": "D",
+      "explanation": "Calcium oxalate is a common constituent of urinary stones.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does hydronephrosis mean?",
+      "options": {
+        "A": "Inflammation of the thyroid",
+        "B": "Air in the renal cortex",
+        "C": "Dilation of the renal collecting system",
+        "D": "Absence of all renal arteries"
+      },
+      "correct_answer": "C",
+      "explanation": "Hydronephrosis is dilation of the renal pelvis and calyces, often related to urinary obstruction.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is renal agenesis?",
+      "options": {
+        "A": "A kidney stone",
+        "B": "Congenital absence of a kidney",
+        "C": "Renal inflammation after injury",
+        "D": "A urinary infection"
+      },
+      "correct_answer": "B",
+      "explanation": "Renal agenesis is failure of a kidney to develop.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which structure conveys urine from the kidney to the bladder?",
+      "options": {
+        "A": "Urethra",
+        "B": "Ureter",
+        "C": "Cystic duct",
+        "D": "Portal vein"
+      },
+      "correct_answer": "B",
+      "explanation": "The ureter transports urine from the renal collecting system to the bladder.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

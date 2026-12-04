@@ -1,0 +1,80 @@
+{
+  "chapter_id": 6,
+  "chapter_name": "Trauma - Spinal, Thoracic and Abdominal Injuries",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is a pneumothorax?",
+      "options": {
+        "A": "Air within a joint",
+        "B": "Air in the pleural space",
+        "C": "Blood in the urinary bladder",
+        "D": "Fluid in the pericardial sac"
+      },
+      "correct_answer": "B",
+      "explanation": "Pleural air can interfere with normal lung expansion.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is a hemothorax?",
+      "options": {
+        "A": "Air in the pleural space",
+        "B": "Blood within the stomach lumen",
+        "C": "Blood within the pleural space",
+        "D": "Lymph in the peritoneum"
+      },
+      "correct_answer": "C",
+      "explanation": "Hemothorax describes accumulation of blood in the pleural cavity.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which structure connects the brain to peripheral nerves through spinal segments?",
+      "options": {
+        "A": "Spinal cord",
+        "B": "Esophagus",
+        "C": "Portal vein",
+        "D": "Thoracic duct"
+      },
+      "correct_answer": "A",
+      "explanation": "The spinal cord conducts neural signals between the brain and spinal nerve pathways.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is the meaning of hemoperitoneum?",
+      "options": {
+        "A": "Air inside the stomach",
+        "B": "Pus in the pleural cavity",
+        "C": "Fluid in the knee joint",
+        "D": "Blood in the peritoneal cavity"
+      },
+      "correct_answer": "D",
+      "explanation": "Hemoperitoneum refers to intraperitoneal bleeding.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which organ separates the thoracic and abdominal cavities?",
+      "options": {
+        "A": "Diaphragm",
+        "B": "Thyroid",
+        "C": "Pancreas",
+        "D": "Spleen"
+      },
+      "correct_answer": "A",
+      "explanation": "The diaphragm is the muscular partition between chest and abdomen.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

@@ -1,0 +1,80 @@
+{
+  "chapter_id": 53,
+  "chapter_name": "Lymphatic Diseases",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the principal role of lymphatic vessels?",
+      "options": {
+        "A": "Produce hydrochloric acid",
+        "B": "Return excess interstitial fluid and transport immune-related material",
+        "C": "Conduct urine",
+        "D": "Pump arterial blood directly"
+      },
+      "correct_answer": "B",
+      "explanation": "Lymphatic vessels help maintain fluid balance and participate in immune function.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is lymphedema?",
+      "options": {
+        "A": "Swelling due to impaired lymphatic drainage",
+        "B": "A kidney stone",
+        "C": "A thyroid tumor",
+        "D": "Air in the pleural space"
+      },
+      "correct_answer": "A",
+      "explanation": "Lymphedema reflects accumulation of fluid related to reduced lymphatic transport.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Where do many lymphocytes encounter antigens?",
+      "options": {
+        "A": "Lymph nodes",
+        "B": "Gastric acid",
+        "C": "Bile ducts",
+        "D": "Ureters"
+      },
+      "correct_answer": "A",
+      "explanation": "Lymph nodes are organized sites of immune surveillance and activation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which parasitic disease is a recognized cause of secondary lymphedema?",
+      "options": {
+        "A": "Giardiasis in every case",
+        "B": "Pinworm infection in every case",
+        "C": "Malaria in every case",
+        "D": "Lymphatic filariasis"
+      },
+      "correct_answer": "D",
+      "explanation": "Lymphatic filarial parasites can damage lymphatic vessels and impair drainage.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is chyle?",
+      "options": {
+        "A": "A red blood cell",
+        "B": "Lymph containing absorbed dietary lipids",
+        "C": "A type of bile stone",
+        "D": "A thyroid hormone"
+      },
+      "correct_answer": "B",
+      "explanation": "Chyle is lipid-rich lymph produced during intestinal fat absorption.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

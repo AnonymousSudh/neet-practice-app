@@ -1,0 +1,80 @@
+{
+  "chapter_id": 47,
+  "chapter_name": "Wound Healing, Tissue Repair & Scar",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which cells arrive early during the inflammatory phase of wound healing?",
+      "options": {
+        "A": "Neutrophils",
+        "B": "Thyroid follicular cells",
+        "C": "Osteocytes",
+        "D": "Retinal rods"
+      },
+      "correct_answer": "A",
+      "explanation": "Neutrophils are among the early inflammatory responders in many wounds.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which cells produce much of the extracellular matrix during repair?",
+      "options": {
+        "A": "Neurons",
+        "B": "Mature erythrocytes",
+        "C": "Fibroblasts",
+        "D": "Platelets alone"
+      },
+      "correct_answer": "C",
+      "explanation": "Fibroblasts contribute collagen and other extracellular matrix molecules.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does angiogenesis mean?",
+      "options": {
+        "A": "Formation of new blood vessels",
+        "B": "Formation of new gallstones",
+        "C": "Loss of all epithelial cells",
+        "D": "Destruction of every lymph node"
+      },
+      "correct_answer": "A",
+      "explanation": "Angiogenesis provides vascular support to growing and repairing tissue.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What distinguishes a keloid from a typical hypertrophic scar?",
+      "options": {
+        "A": "It never contains collagen",
+        "B": "It consists only of normal epidermis",
+        "C": "It extends beyond the original wound boundaries",
+        "D": "It always resolves immediately"
+      },
+      "correct_answer": "C",
+      "explanation": "Keloids extend beyond the original injury margins, unlike hypertrophic scars which remain within them.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which phase involves reorganization of collagen and gradual changes in scar strength?",
+      "options": {
+        "A": "Remodeling",
+        "B": "Initial bleeding alone",
+        "C": "Gastric digestion",
+        "D": "Embryonic development"
+      },
+      "correct_answer": "A",
+      "explanation": "Remodeling reorganizes extracellular matrix as healing progresses.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

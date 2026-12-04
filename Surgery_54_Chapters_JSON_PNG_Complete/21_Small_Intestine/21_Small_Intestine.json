@@ -1,0 +1,80 @@
+{
+  "chapter_id": 21,
+  "chapter_name": "Small Intestine",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which segment is the final part of the small intestine?",
+      "options": {
+        "A": "Duodenum",
+        "B": "Ileum",
+        "C": "Cecum",
+        "D": "Jejunum"
+      },
+      "correct_answer": "B",
+      "explanation": "The ileum ends at the ileocecal junction.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which structures increase intestinal absorptive surface area?",
+      "options": {
+        "A": "Alveoli",
+        "B": "Villi and microvilli",
+        "C": "Synovial folds",
+        "D": "Glomeruli"
+      },
+      "correct_answer": "B",
+      "explanation": "Villi and microvilli increase the surface available for nutrient absorption.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is Meckel diverticulum a remnant of?",
+      "options": {
+        "A": "Mullerian duct",
+        "B": "Urachus",
+        "C": "Thyroglossal duct",
+        "D": "Vitelline duct"
+      },
+      "correct_answer": "D",
+      "explanation": "Meckel diverticulum results from persistence of part of the embryonic vitelline duct.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which condition can reduce absorptive capacity after extensive small bowel loss?",
+      "options": {
+        "A": "Nephrotic syndrome",
+        "B": "Short bowel syndrome",
+        "C": "Raynaud phenomenon",
+        "D": "Graves disease"
+      },
+      "correct_answer": "B",
+      "explanation": "Loss of functional small intestine can compromise nutrient and fluid absorption.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is the primary role of Peyer patches?",
+      "options": {
+        "A": "Mucosal immune surveillance",
+        "B": "Red cell filtration",
+        "C": "Thyroid hormone secretion",
+        "D": "Bile production"
+      },
+      "correct_answer": "A",
+      "explanation": "Peyer patches are organized lymphoid tissues within the intestine.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

@@ -1,0 +1,80 @@
+{
+  "chapter_id": 26,
+  "chapter_name": "Anus and Anal Canal",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which muscle contributes voluntary control of the anal canal?",
+      "options": {
+        "A": "Pyloric sphincter",
+        "B": "Internal anal sphincter alone",
+        "C": "Diaphragm",
+        "D": "External anal sphincter"
+      },
+      "correct_answer": "D",
+      "explanation": "The external anal sphincter is skeletal muscle under voluntary control.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is an anal fissure?",
+      "options": {
+        "A": "A breast abscess",
+        "B": "A liver cyst",
+        "C": "A kidney stone",
+        "D": "A linear tear of the anal lining"
+      },
+      "correct_answer": "D",
+      "explanation": "An anal fissure is a tear in the anoderm and may cause pain during defecation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is an anal fistula?",
+      "options": {
+        "A": "An abnormal tract connecting the anal canal region to another surface",
+        "B": "A stomach ulcer",
+        "C": "A normal blood vessel",
+        "D": "A thyroid nodule"
+      },
+      "correct_answer": "A",
+      "explanation": "An anal fistula is an abnormal epithelialized or inflammatory tract.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is the usual relationship of internal hemorrhoids to the dentate line?",
+      "options": {
+        "A": "They originate in the bladder",
+        "B": "They are unrelated to anal anatomy",
+        "C": "They are located only in the stomach",
+        "D": "They originate above it"
+      },
+      "correct_answer": "D",
+      "explanation": "Internal hemorrhoidal cushions arise proximal to the dentate line.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which tissue is the main component of the internal anal sphincter?",
+      "options": {
+        "A": "Cardiac muscle",
+        "B": "Bone",
+        "C": "Cartilage",
+        "D": "Smooth muscle"
+      },
+      "correct_answer": "D",
+      "explanation": "The internal anal sphincter is a thickened continuation of circular smooth muscle.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

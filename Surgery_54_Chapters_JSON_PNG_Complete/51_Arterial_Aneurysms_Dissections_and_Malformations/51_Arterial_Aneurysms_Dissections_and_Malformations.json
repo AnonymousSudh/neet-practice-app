@@ -1,0 +1,80 @@
+{
+  "chapter_id": 51,
+  "chapter_name": "Arterial Aneurysms, Dissections and Malformations",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is an arterial aneurysm?",
+      "options": {
+        "A": "A benign skin cyst",
+        "B": "Abnormal localized dilation of an artery",
+        "C": "A narrow urinary duct",
+        "D": "A collection of bile"
+      },
+      "correct_answer": "B",
+      "explanation": "An aneurysm is pathological arterial dilation relative to expected vessel size.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is an aortic dissection?",
+      "options": {
+        "A": "A gallbladder stone",
+        "B": "A congenital absence of the spleen",
+        "C": "A tear in the anal lining",
+        "D": "Separation of layers of the aortic wall by blood"
+      },
+      "correct_answer": "D",
+      "explanation": "Dissection involves blood entering and separating layers of the aortic wall.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is a pseudoaneurysm?",
+      "options": {
+        "A": "A thyroid cyst",
+        "B": "A normal artery with intact wall layers",
+        "C": "A contained blood collection communicating with an artery through a wall defect",
+        "D": "A venous valve"
+      },
+      "correct_answer": "C",
+      "explanation": "A pseudoaneurysm is contained by surrounding tissues rather than all normal arterial wall layers.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is an arteriovenous malformation?",
+      "options": {
+        "A": "An intestinal diverticulum",
+        "B": "An abnormal connection between arterial and venous circulations",
+        "C": "A normal alveolus",
+        "D": "A ureteral calculus"
+      },
+      "correct_answer": "B",
+      "explanation": "AV malformations contain abnormal vascular connections bypassing typical capillary architecture.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is the main artery of the abdominal systemic circulation?",
+      "options": {
+        "A": "Abdominal aorta",
+        "B": "Cystic duct",
+        "C": "Thoracic duct",
+        "D": "Portal vein"
+      },
+      "correct_answer": "A",
+      "explanation": "The abdominal aorta supplies major arterial branches to abdominal structures and lower limbs.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

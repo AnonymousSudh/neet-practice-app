@@ -1,0 +1,80 @@
+{
+  "chapter_id": 50,
+  "chapter_name": "Ischemic Arterial Diseases",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is tissue ischemia?",
+      "options": {
+        "A": "Insufficient blood supply to meet tissue needs",
+        "B": "Excess formation of bile",
+        "C": "Normal tissue growth",
+        "D": "A bacterial species"
+      },
+      "correct_answer": "A",
+      "explanation": "Ischemia occurs when perfusion is insufficient for metabolic requirements.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is atherosclerosis characterized by?",
+      "options": {
+        "A": "Fluid accumulation in the pleura",
+        "B": "Loss of thyroid follicles",
+        "C": "Plaque formation in arterial walls",
+        "D": "A stone in the ureter"
+      },
+      "correct_answer": "C",
+      "explanation": "Atherosclerosis involves lipid-rich plaques and inflammatory changes in arterial walls.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is intermittent claudication?",
+      "options": {
+        "A": "Exertional muscle discomfort related to impaired arterial perfusion",
+        "B": "A painless skin cyst",
+        "C": "Pain on swallowing",
+        "D": "Persistent cough due to infection"
+      },
+      "correct_answer": "A",
+      "explanation": "Claudication can reflect a mismatch between muscle blood supply and exercise demand.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What does the ankle-brachial index compare?",
+      "options": {
+        "A": "Ankle systolic pressure with arm systolic pressure",
+        "B": "Serum sodium with potassium",
+        "C": "Body weight with height",
+        "D": "Heart rate with temperature"
+      },
+      "correct_answer": "A",
+      "explanation": "ABI is a noninvasive measure that helps assess peripheral arterial circulation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which artery carries blood from the heart into systemic circulation?",
+      "options": {
+        "A": "Pulmonary vein",
+        "B": "Portal vein",
+        "C": "Aorta",
+        "D": "Inferior vena cava"
+      },
+      "correct_answer": "C",
+      "explanation": "The aorta is the main systemic artery leaving the left ventricle.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

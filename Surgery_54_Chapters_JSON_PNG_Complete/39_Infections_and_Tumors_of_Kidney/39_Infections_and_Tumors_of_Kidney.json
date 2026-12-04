@@ -1,0 +1,80 @@
+{
+  "chapter_id": 39,
+  "chapter_name": "Infections and Tumors of Kidney",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is pyelonephritis?",
+      "options": {
+        "A": "Infection involving the kidney and renal pelvis",
+        "B": "A gallbladder stone",
+        "C": "A colonic polyp",
+        "D": "Inflammation of the thyroid"
+      },
+      "correct_answer": "A",
+      "explanation": "Pyelonephritis is an upper urinary tract infection affecting renal tissue.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which histological subtype is a common form of renal cell carcinoma?",
+      "options": {
+        "A": "Clear cell renal cell carcinoma",
+        "B": "Papillary thyroid carcinoma",
+        "C": "Basal cell carcinoma",
+        "D": "Gastric signet ring carcinoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Clear cell RCC is a major histological subtype of renal cell cancer.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which pediatric renal tumor is also called nephroblastoma?",
+      "options": {
+        "A": "Wilms tumor",
+        "B": "Neuroblastoma",
+        "C": "Retinoblastoma",
+        "D": "Hepatoblastoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Wilms tumor is an embryonal renal malignancy of childhood.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What does hematuria mean?",
+      "options": {
+        "A": "Protein in saliva",
+        "B": "Fat in stool",
+        "C": "Blood in urine",
+        "D": "Bile in blood only"
+      },
+      "correct_answer": "C",
+      "explanation": "Hematuria refers to red blood cells or blood detected in urine.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which genetic syndrome is associated with clear cell renal carcinoma?",
+      "options": {
+        "A": "Von Hippel-Lindau syndrome",
+        "B": "Turner syndrome",
+        "C": "Marfan syndrome",
+        "D": "Down syndrome"
+      },
+      "correct_answer": "A",
+      "explanation": "VHL syndrome predisposes to clear cell renal carcinoma and several other tumors.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

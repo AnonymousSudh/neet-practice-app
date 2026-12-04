@@ -1,0 +1,80 @@
+{
+  "chapter_id": 24,
+  "chapter_name": "Polyps and Colorectal Carcinoma",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which polyp category has recognized malignant potential?",
+      "options": {
+        "A": "Typical small distal hyperplastic polyp",
+        "B": "Lymphoid aggregate",
+        "C": "Inflammatory pseudopolyp alone",
+        "D": "Adenomatous polyp"
+      },
+      "correct_answer": "D",
+      "explanation": "Adenomas can be precursors to colorectal carcinoma; risk depends on lesion features.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which inherited syndrome is associated with pathogenic APC variants?",
+      "options": {
+        "A": "Klinefelter syndrome",
+        "B": "Turner syndrome",
+        "C": "Marfan syndrome",
+        "D": "Familial adenomatous polyposis"
+      },
+      "correct_answer": "D",
+      "explanation": "FAP is an inherited colorectal polyposis syndrome associated with APC.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which inherited cancer syndrome is linked to DNA mismatch repair defects?",
+      "options": {
+        "A": "Noonan syndrome",
+        "B": "Down syndrome",
+        "C": "DiGeorge syndrome",
+        "D": "Lynch syndrome"
+      },
+      "correct_answer": "D",
+      "explanation": "Lynch syndrome arises from inherited mismatch repair pathway abnormalities.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is the most common histological type of colorectal cancer?",
+      "options": {
+        "A": "Glioma",
+        "B": "Adenocarcinoma",
+        "C": "Chondrosarcoma",
+        "D": "Basal cell carcinoma"
+      },
+      "correct_answer": "B",
+      "explanation": "Most colorectal cancers originate from glandular epithelium.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does CEA stand for in colorectal oncology?",
+      "options": {
+        "A": "Carcinoembryonic antigen",
+        "B": "Cerebral electrical activity",
+        "C": "Cardiac ejection amplitude",
+        "D": "Central esophageal artery"
+      },
+      "correct_answer": "A",
+      "explanation": "CEA is a tumor-associated marker used in selected colorectal cancer follow-up contexts.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

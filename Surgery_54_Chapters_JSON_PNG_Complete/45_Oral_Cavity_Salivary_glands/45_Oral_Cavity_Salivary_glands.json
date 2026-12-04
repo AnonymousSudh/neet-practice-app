@@ -1,0 +1,80 @@
+{
+  "chapter_id": 45,
+  "chapter_name": "Oral Cavity & Salivary glands",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which is the largest major salivary gland?",
+      "options": {
+        "A": "Pituitary gland",
+        "B": "Parotid gland",
+        "C": "Thyroid gland",
+        "D": "Sublingual gland"
+      },
+      "correct_answer": "B",
+      "explanation": "The parotid is the largest of the paired major salivary glands.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which nerve has a close anatomical relationship to the parotid gland?",
+      "options": {
+        "A": "Femoral nerve",
+        "B": "Facial nerve",
+        "C": "Optic nerve",
+        "D": "Tibial nerve"
+      },
+      "correct_answer": "B",
+      "explanation": "The facial nerve branches within the parotid gland.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does sialolithiasis mean?",
+      "options": {
+        "A": "Inflammation of the colon",
+        "B": "A bone fracture",
+        "C": "Formation of stones in the gallbladder",
+        "D": "Formation of stones in a salivary gland or duct"
+      },
+      "correct_answer": "D",
+      "explanation": "Sialolithiasis refers to calculi within salivary pathways.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which benign salivary gland tumor is commonly encountered?",
+      "options": {
+        "A": "Glioblastoma",
+        "B": "Osteosarcoma",
+        "C": "Hepatocellular carcinoma",
+        "D": "Pleomorphic adenoma"
+      },
+      "correct_answer": "D",
+      "explanation": "Pleomorphic adenoma is a common benign salivary gland neoplasm.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which histological type accounts for most oral cavity cancers?",
+      "options": {
+        "A": "Squamous cell carcinoma",
+        "B": "Renal clear cell carcinoma",
+        "C": "Medulloblastoma",
+        "D": "Papillary thyroid carcinoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Oral cavity cancers commonly arise from squamous epithelium.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

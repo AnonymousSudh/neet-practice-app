@@ -1,0 +1,80 @@
+{
+  "chapter_id": 17,
+  "chapter_name": "Esophagus - GERD & Carcinoma",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is gastroesophageal reflux disease associated with?",
+      "options": {
+        "A": "Reflux of gastric contents causing troublesome symptoms or complications",
+        "B": "Inflammation of the spleen",
+        "C": "Excess bile formation alone",
+        "D": "An absent appendix"
+      },
+      "correct_answer": "A",
+      "explanation": "GERD describes clinically significant reflux into the esophagus.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What epithelial change defines Barrett esophagus under commonly used diagnostic criteria?",
+      "options": {
+        "A": "Replacement by cartilage",
+        "B": "Transformation to skeletal muscle",
+        "C": "Intestinal metaplasia replacing distal squamous epithelium",
+        "D": "Loss of all epithelial cells"
+      },
+      "correct_answer": "C",
+      "explanation": "Barrett esophagus involves metaplastic columnar epithelium; criteria can vary by guideline.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which malignancy is associated with Barrett esophagus?",
+      "options": {
+        "A": "Hepatoblastoma",
+        "B": "Esophageal adenocarcinoma",
+        "C": "Renal cell carcinoma",
+        "D": "Osteosarcoma"
+      },
+      "correct_answer": "B",
+      "explanation": "Barrett esophagus increases the risk of esophageal adenocarcinoma.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which is a common major histological type of esophageal cancer?",
+      "options": {
+        "A": "Meningioma",
+        "B": "Squamous cell carcinoma",
+        "C": "Neuroblastoma",
+        "D": "Basal cell carcinoma"
+      },
+      "correct_answer": "B",
+      "explanation": "Squamous cell carcinoma is one of the major esophageal malignancies.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does an upper gastrointestinal endoscopy allow clinicians to assess directly?",
+      "options": {
+        "A": "The cerebral ventricles",
+        "B": "The inner ear",
+        "C": "The spinal cord",
+        "D": "The mucosal lining of the upper digestive tract"
+      },
+      "correct_answer": "D",
+      "explanation": "Endoscopy provides visualization of the esophagus, stomach and proximal duodenum.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

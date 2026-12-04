@@ -1,0 +1,80 @@
+{
+  "chapter_id": 22,
+  "chapter_name": "Large Intestine",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which region connects the ileum to the ascending colon?",
+      "options": {
+        "A": "Rectum",
+        "B": "Cecum",
+        "C": "Transverse colon",
+        "D": "Sigmoid colon"
+      },
+      "correct_answer": "B",
+      "explanation": "The cecum receives small bowel contents through the ileocecal junction.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is a primary physiological role of the colon?",
+      "options": {
+        "A": "Production of insulin",
+        "B": "Formation of urine",
+        "C": "Gas exchange with blood",
+        "D": "Absorption of water and electrolytes"
+      },
+      "correct_answer": "D",
+      "explanation": "The colon absorbs water and electrolytes and helps form stool.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which inflammatory bowel disease typically starts in the rectum and extends continuously proximally?",
+      "options": {
+        "A": "Ulcerative colitis",
+        "B": "Crohn disease",
+        "C": "Celiac disease",
+        "D": "Acute appendicitis"
+      },
+      "correct_answer": "A",
+      "explanation": "Ulcerative colitis usually involves continuous inflammation beginning at the rectum.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is a colonic diverticulum?",
+      "options": {
+        "A": "A kidney stone",
+        "B": "A lymph node inside the lung",
+        "C": "A blood cell",
+        "D": "An outpouching of the bowel wall"
+      },
+      "correct_answer": "D",
+      "explanation": "Colonic diverticula are sac-like protrusions of the bowel wall.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does volvulus refer to?",
+      "options": {
+        "A": "A kidney infection",
+        "B": "A benign breast tumor",
+        "C": "Thyroid enlargement",
+        "D": "Twisting of a bowel segment around its mesentery"
+      },
+      "correct_answer": "D",
+      "explanation": "Volvulus is bowel rotation that may interfere with passage and circulation.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

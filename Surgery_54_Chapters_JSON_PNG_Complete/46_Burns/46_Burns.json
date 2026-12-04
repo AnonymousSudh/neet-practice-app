@@ -1,0 +1,80 @@
+{
+  "chapter_id": 46,
+  "chapter_name": "Burns",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does a superficial burn primarily involve?",
+      "options": {
+        "A": "Only the subcutaneous fat",
+        "B": "Only the muscle",
+        "C": "Epidermis",
+        "D": "All underlying bone in every case"
+      },
+      "correct_answer": "C",
+      "explanation": "Superficial burns affect the epidermis.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which skin layer lies immediately below the epidermis?",
+      "options": {
+        "A": "Peritoneum",
+        "B": "Pleura",
+        "C": "Dura mater",
+        "D": "Dermis"
+      },
+      "correct_answer": "D",
+      "explanation": "The dermis is the connective tissue layer beneath the epidermis.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does TBSA mean in burn assessment?",
+      "options": {
+        "A": "Tissue biopsy sample analysis",
+        "B": "Thoracic bone surface angle",
+        "C": "Total blood sodium activity",
+        "D": "Total body surface area"
+      },
+      "correct_answer": "D",
+      "explanation": "TBSA describes the proportion of body surface involved and helps characterize burn extent.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is a major normal function of the skin barrier?",
+      "options": {
+        "A": "Secrete thyroid hormones",
+        "B": "Filter urine",
+        "C": "Produce bile",
+        "D": "Limit fluid loss and help protect against infection"
+      },
+      "correct_answer": "D",
+      "explanation": "Intact skin helps regulate fluid balance and limits pathogen entry.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which cell type contributes to collagen production during skin repair?",
+      "options": {
+        "A": "Thyroid C cells",
+        "B": "Pancreatic alpha cells",
+        "C": "Fibroblasts",
+        "D": "Erythrocytes"
+      },
+      "correct_answer": "C",
+      "explanation": "Fibroblasts synthesize extracellular matrix components during repair.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

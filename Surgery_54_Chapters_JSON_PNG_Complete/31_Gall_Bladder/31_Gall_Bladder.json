@@ -1,0 +1,80 @@
+{
+  "chapter_id": 31,
+  "chapter_name": "Gall Bladder",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the primary role of the gallbladder?",
+      "options": {
+        "A": "Filter blood cells",
+        "B": "Produce insulin",
+        "C": "Store and concentrate bile",
+        "D": "Synthesize thyroid hormone"
+      },
+      "correct_answer": "C",
+      "explanation": "The gallbladder stores bile produced by the liver and concentrates it.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which duct connects the gallbladder to the extrahepatic biliary system?",
+      "options": {
+        "A": "Cystic duct",
+        "B": "Pancreatic duct",
+        "C": "Ureter",
+        "D": "Thoracic duct"
+      },
+      "correct_answer": "A",
+      "explanation": "The cystic duct joins the common hepatic duct to form the common bile duct in typical anatomy.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does cholelithiasis mean?",
+      "options": {
+        "A": "Inflammation of the appendix",
+        "B": "Gallstones",
+        "C": "Kidney stones",
+        "D": "Pancreatic cancer"
+      },
+      "correct_answer": "B",
+      "explanation": "Cholelithiasis refers to calculi in the gallbladder.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is cholecystitis?",
+      "options": {
+        "A": "Inflammation of the thyroid",
+        "B": "Inflammation of the esophagus",
+        "C": "Inflammation of the spleen",
+        "D": "Inflammation of the gallbladder"
+      },
+      "correct_answer": "D",
+      "explanation": "Cholecystitis is gallbladder inflammation, commonly associated with gallstones.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which imaging method is commonly used for initial evaluation of suspected gallstones?",
+      "options": {
+        "A": "Spirometry",
+        "B": "Ultrasound",
+        "C": "Electroencephalography",
+        "D": "Bone densitometry"
+      },
+      "correct_answer": "B",
+      "explanation": "Ultrasound can demonstrate gallstones and gallbladder abnormalities.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

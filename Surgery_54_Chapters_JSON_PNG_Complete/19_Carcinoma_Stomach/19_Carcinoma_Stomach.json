@@ -1,0 +1,80 @@
+{
+  "chapter_id": 19,
+  "chapter_name": "Carcinoma Stomach",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the most common histological category of gastric malignancy?",
+      "options": {
+        "A": "Glioblastoma",
+        "B": "Melanoma",
+        "C": "Osteosarcoma",
+        "D": "Adenocarcinoma"
+      },
+      "correct_answer": "D",
+      "explanation": "Most malignant gastric tumors are adenocarcinomas.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which infection increases gastric adenocarcinoma risk?",
+      "options": {
+        "A": "Varicella virus",
+        "B": "Rhinovirus",
+        "C": "Tetanus infection",
+        "D": "Helicobacter pylori"
+      },
+      "correct_answer": "D",
+      "explanation": "Chronic H. pylori gastritis can contribute to a pathway toward gastric cancer.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does linitis plastica describe?",
+      "options": {
+        "A": "A focal kidney calculus",
+        "B": "Diffuse infiltration and stiffening of the gastric wall",
+        "C": "A dilated bile duct",
+        "D": "A small benign skin cyst"
+      },
+      "correct_answer": "B",
+      "explanation": "Diffuse infiltrative gastric carcinoma may produce a rigid thickened stomach.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which histological classification distinguishes intestinal and diffuse gastric adenocarcinoma types?",
+      "options": {
+        "A": "Apgar score",
+        "B": "Lauren classification",
+        "C": "Glasgow Coma Scale",
+        "D": "Child-Pugh score"
+      },
+      "correct_answer": "B",
+      "explanation": "The Lauren system divides gastric adenocarcinoma into major histological patterns.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which is the usual means of obtaining tissue to establish gastric cancer histology?",
+      "options": {
+        "A": "Electrocardiography",
+        "B": "Urinalysis",
+        "C": "Spirometry",
+        "D": "Endoscopic biopsy"
+      },
+      "correct_answer": "D",
+      "explanation": "Biopsy specimens allow microscopic characterization of suspicious gastric lesions.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

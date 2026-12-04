@@ -1,0 +1,80 @@
+{
+  "chapter_id": 4,
+  "chapter_name": "Paediatric Surgery",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which condition is characterized by bowel telescoping into an adjacent segment?",
+      "options": {
+        "A": "Omphalocele",
+        "B": "Pyloric stenosis",
+        "C": "Intussusception",
+        "D": "Hydrocele"
+      },
+      "correct_answer": "C",
+      "explanation": "Intussusception is invagination of one bowel segment into another.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which congenital condition involves absence of enteric ganglion cells in a bowel segment?",
+      "options": {
+        "A": "Cleft lip",
+        "B": "Meckel diverticulum",
+        "C": "Hirschsprung disease",
+        "D": "Hypospadias"
+      },
+      "correct_answer": "C",
+      "explanation": "Aganglionosis disrupts coordinated bowel motility in Hirschsprung disease.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is the defining anatomical feature of gastroschisis?",
+      "options": {
+        "A": "An abdominal wall defect without a covering sac",
+        "B": "An absent diaphragm",
+        "C": "A narrowed urethral meatus",
+        "D": "A covered umbilical hernia in all cases"
+      },
+      "correct_answer": "A",
+      "explanation": "Gastroschisis involves exposed bowel through an abdominal wall defect, typically near the umbilicus.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which structure is hypertrophied in infantile hypertrophic pyloric stenosis?",
+      "options": {
+        "A": "Appendiceal wall",
+        "B": "Urinary bladder detrusor",
+        "C": "Esophageal mucosa",
+        "D": "Pyloric muscle"
+      },
+      "correct_answer": "D",
+      "explanation": "Thickening of the pyloric muscle narrows the gastric outlet.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does cryptorchidism mean?",
+      "options": {
+        "A": "A congenitally absent kidney",
+        "B": "A ureteral stone",
+        "C": "A diaphragmatic defect",
+        "D": "An undescended testis"
+      },
+      "correct_answer": "D",
+      "explanation": "Cryptorchidism describes failure of a testis to reach its usual scrotal position.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

@@ -1,0 +1,80 @@
+{
+  "chapter_id": 20,
+  "chapter_name": "Metabolic & Bariatric Surgery",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is a major aim of metabolic surgery?",
+      "options": {
+        "A": "Eliminate the need for nutrition",
+        "B": "Change inherited blood group",
+        "C": "Create immunity to all infections",
+        "D": "Improve health outcomes associated with obesity and metabolic disease"
+      },
+      "correct_answer": "D",
+      "explanation": "Metabolic surgery is intended to improve metabolic health in appropriately selected patients.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What does BMI mathematically relate?",
+      "options": {
+        "A": "Age and temperature",
+        "B": "Blood pressure and pulse",
+        "C": "Glucose and sodium",
+        "D": "Weight and squared height"
+      },
+      "correct_answer": "D",
+      "explanation": "BMI is calculated using weight in kilograms divided by height in meters squared; clinical interpretation depends on age and context.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which nutrient requires intrinsic factor for efficient absorption in the terminal ileum?",
+      "options": {
+        "A": "Vitamin C",
+        "B": "Glucose",
+        "C": "Sodium",
+        "D": "Vitamin B12"
+      },
+      "correct_answer": "D",
+      "explanation": "Vitamin B12 absorption depends on intrinsic factor and intact ileal absorption mechanisms.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Why is long-term nutritional follow-up important after bariatric surgery?",
+      "options": {
+        "A": "All nutrient absorption becomes excessive",
+        "B": "Blood group changes permanently",
+        "C": "All follow-up is unnecessary",
+        "D": "Nutrient deficiencies can develop"
+      },
+      "correct_answer": "D",
+      "explanation": "Changes in anatomy, intake and absorption can affect nutritional status.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is dumping syndrome associated with?",
+      "options": {
+        "A": "Obstruction of the urinary tract",
+        "B": "Failure of thyroid hormone secretion",
+        "C": "Rapid delivery of gastric contents to the small intestine",
+        "D": "Inflammation of the skin alone"
+      },
+      "correct_answer": "C",
+      "explanation": "Rapid nutrient transit can produce gastrointestinal and vasomotor symptoms after some gastric operations.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

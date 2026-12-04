@@ -1,0 +1,80 @@
+{
+  "chapter_id": 44,
+  "chapter_name": "Head Injury",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is a concussion?",
+      "options": {
+        "A": "A chronic thyroid disorder",
+        "B": "A bone infection",
+        "C": "A traumatic disturbance of brain function",
+        "D": "A congenital kidney anomaly"
+      },
+      "correct_answer": "C",
+      "explanation": "Concussion is a form of traumatic brain injury involving functional neurological disturbance.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Where does an epidural hematoma accumulate?",
+      "options": {
+        "A": "Between pleura and lung only",
+        "B": "In the peritoneal cavity",
+        "C": "Between the skull and dura mater",
+        "D": "Inside the urinary bladder"
+      },
+      "correct_answer": "C",
+      "explanation": "An intracranial epidural hematoma collects between the inner skull and dura.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Where does a subdural hematoma accumulate?",
+      "options": {
+        "A": "Between the skull and skin only",
+        "B": "Between the dura and arachnoid layers",
+        "C": "In the pleural space",
+        "D": "Inside the stomach"
+      },
+      "correct_answer": "B",
+      "explanation": "A subdural hematoma occupies the potential space beneath the dura.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What does intracranial pressure refer to?",
+      "options": {
+        "A": "Pressure in the urinary bladder",
+        "B": "Pressure within the skull",
+        "C": "Pressure within the gallbladder",
+        "D": "Pressure inside the colon"
+      },
+      "correct_answer": "B",
+      "explanation": "Intracranial pressure reflects interactions among brain tissue, cerebrospinal fluid and intracranial blood.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which imaging modality is commonly used to assess acute intracranial bleeding?",
+      "options": {
+        "A": "Mammography",
+        "B": "Urinalysis",
+        "C": "Spirometry",
+        "D": "Noncontrast head CT"
+      },
+      "correct_answer": "D",
+      "explanation": "Head CT can rapidly identify many forms of acute intracranial hemorrhage.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

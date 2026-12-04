@@ -1,0 +1,80 @@
+{
+  "chapter_id": 49,
+  "chapter_name": "Thorax & Lungs",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Where does pulmonary gas exchange primarily occur?",
+      "options": {
+        "A": "Alveoli",
+        "B": "Trachea",
+        "C": "Pleural space",
+        "D": "Esophagus"
+      },
+      "correct_answer": "A",
+      "explanation": "Alveoli provide a large surface for oxygen and carbon dioxide exchange.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is a pleural effusion?",
+      "options": {
+        "A": "Air within a bone",
+        "B": "A stone in the bile duct",
+        "C": "Excess fluid in the bladder",
+        "D": "Excess fluid in the pleural space"
+      },
+      "correct_answer": "D",
+      "explanation": "A pleural effusion is fluid accumulation between pleural surfaces.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which cells produce pulmonary surfactant?",
+      "options": {
+        "A": "Renal podocytes",
+        "B": "Type II alveolar cells",
+        "C": "Hepatocytes",
+        "D": "Type I alveolar cells"
+      },
+      "correct_answer": "B",
+      "explanation": "Type II pneumocytes synthesize surfactant, which reduces alveolar surface tension.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What does atelectasis describe?",
+      "options": {
+        "A": "A thyroid nodule",
+        "B": "Inflammation of the appendix",
+        "C": "Incomplete expansion or collapse of lung tissue",
+        "D": "Kidney enlargement"
+      },
+      "correct_answer": "C",
+      "explanation": "Atelectasis involves loss of aeration in affected lung regions.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which histological lung cancer type is commonly classified as non-small cell carcinoma?",
+      "options": {
+        "A": "Small cell carcinoma",
+        "B": "Medulloblastoma",
+        "C": "Neuroblastoma",
+        "D": "Adenocarcinoma"
+      },
+      "correct_answer": "D",
+      "explanation": "Lung adenocarcinoma is one of the major non-small cell lung cancer subtypes.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

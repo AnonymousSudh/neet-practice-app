@@ -1,0 +1,336 @@
+{
+  "chapter_id": 1,
+  "chapter_name": "Fluids, Electrolytes & Nutrition",
+  "total_questions": 23,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which body-fluid compartment contains most of the body's total water?",
+      "options": {
+        "A": "Blood plasma",
+        "B": "Intracellular fluid",
+        "C": "Interstitial fluid",
+        "D": "Lymph"
+      },
+      "correct_answer": "B",
+      "explanation": "Intracellular fluid contains the largest share of total body water.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which ion is the main positively charged ion in extracellular fluid?",
+      "options": {
+        "A": "Potassium",
+        "B": "Magnesium",
+        "C": "Sodium",
+        "D": "Calcium"
+      },
+      "correct_answer": "C",
+      "explanation": "Sodium is the principal extracellular cation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which ion is the principal positively charged ion inside cells?",
+      "options": {
+        "A": "Potassium",
+        "B": "Sodium",
+        "C": "Chloride",
+        "D": "Bicarbonate"
+      },
+      "correct_answer": "A",
+      "explanation": "Potassium is the major intracellular cation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is osmosis?",
+      "options": {
+        "A": "Movement of proteins by active transport",
+        "B": "Conversion of glucose into glycogen",
+        "C": "Movement of ions through a pump",
+        "D": "Movement of water across a selectively permeable membrane in response to an osmotic gradient"
+      },
+      "correct_answer": "D",
+      "explanation": "Osmosis describes water movement driven by a difference in effective solute concentration.",
+      "question_image": "images/question_04.png",
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does the term oliguria describe?",
+      "options": {
+        "A": "Excessive thirst",
+        "B": "Reduced urine production",
+        "C": "Excessive urine production",
+        "D": "Painful urination"
+      },
+      "correct_answer": "B",
+      "explanation": "Oliguria means abnormally low urine output.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 6,
+      "question": "Which hormone increases water reabsorption in the kidney collecting ducts?",
+      "options": {
+        "A": "Insulin",
+        "B": "Glucagon",
+        "C": "Antidiuretic hormone",
+        "D": "Thyroxine"
+      },
+      "correct_answer": "C",
+      "explanation": "Antidiuretic hormone increases collecting-duct water permeability.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 7,
+      "question": "What is the usual effect of aldosterone on renal sodium handling?",
+      "options": {
+        "A": "Increased sodium reabsorption",
+        "B": "Complete inhibition of filtration",
+        "C": "Increased sodium loss in all circumstances",
+        "D": "No effect on sodium transport"
+      },
+      "correct_answer": "A",
+      "explanation": "Aldosterone promotes sodium reabsorption in the distal nephron.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 8,
+      "question": "Which finding describes hyponatremia?",
+      "options": {
+        "A": "Elevated plasma calcium",
+        "B": "Reduced plasma potassium",
+        "C": "Elevated plasma sodium",
+        "D": "Reduced plasma sodium"
+      },
+      "correct_answer": "D",
+      "explanation": "Hyponatremia refers to a serum sodium concentration below the normal range.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 9,
+      "question": "What is the main acid-base disturbance associated with substantial loss of gastric hydrochloric acid?",
+      "options": {
+        "A": "Respiratory acidosis",
+        "B": "Metabolic alkalosis",
+        "C": "Respiratory alkalosis",
+        "D": "Metabolic acidosis"
+      },
+      "correct_answer": "B",
+      "explanation": "Loss of gastric acid can increase blood bicarbonate relative to acid, producing metabolic alkalosis.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 10,
+      "question": "Which fluid compartment is directly expanded by an increase in plasma volume?",
+      "options": {
+        "A": "Intracellular compartment",
+        "B": "Cell nucleus",
+        "C": "Intravascular compartment",
+        "D": "Intracellular organelles"
+      },
+      "correct_answer": "C",
+      "explanation": "Plasma is the liquid component of blood within the vascular compartment.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 11,
+      "question": "Why can a low plasma albumin concentration contribute to edema?",
+      "options": {
+        "A": "It lowers plasma oncotic pressure",
+        "B": "It stops all lymph flow",
+        "C": "It increases oxygen binding",
+        "D": "It prevents sodium filtration entirely"
+      },
+      "correct_answer": "A",
+      "explanation": "Reduced plasma oncotic pressure favors fluid accumulation in interstitial tissue.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 12,
+      "question": "Which measurement expresses body mass relative to squared height?",
+      "options": {
+        "A": "Serum osmolality",
+        "B": "Hematocrit",
+        "C": "Creatinine clearance",
+        "D": "Body mass index"
+      },
+      "correct_answer": "D",
+      "explanation": "Body mass index is body mass in kilograms divided by height in meters squared.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 13,
+      "question": "What distinguishes enteral from parenteral nutrition?",
+      "options": {
+        "A": "Enteral nutrition always contains no protein",
+        "B": "Enteral nutrition uses the gastrointestinal tract",
+        "C": "Parenteral nutrition is absorbed only through the stomach",
+        "D": "Both terms describe identical delivery routes"
+      },
+      "correct_answer": "B",
+      "explanation": "Enteral nutrition uses the gastrointestinal tract; parenteral nutrition bypasses it.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_13.png"
+      ]
+    },
+    {
+      "id": 14,
+      "question": "Which nutrient class provides amino acids?",
+      "options": {
+        "A": "Carbohydrates",
+        "B": "Lipids",
+        "C": "Proteins",
+        "D": "Minerals"
+      },
+      "correct_answer": "C",
+      "explanation": "Proteins are composed of amino acids and supply them for tissue maintenance.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 15,
+      "question": "Which of the following is a micronutrient rather than a macronutrient?",
+      "options": {
+        "A": "Zinc",
+        "B": "Protein",
+        "C": "Fat",
+        "D": "Carbohydrate"
+      },
+      "correct_answer": "A",
+      "explanation": "Zinc is an essential trace mineral.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 16,
+      "question": "Which part of the small intestine is particularly important for vitamin B12 absorption?",
+      "options": {
+        "A": "Duodenum",
+        "B": "Proximal jejunum",
+        "C": "Stomach",
+        "D": "Terminal ileum"
+      },
+      "correct_answer": "D",
+      "explanation": "The terminal ileum absorbs the intrinsic-factor–vitamin B12 complex.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 17,
+      "question": "What is the main digestive role of bile salts?",
+      "options": {
+        "A": "Breaking down DNA",
+        "B": "Facilitating absorption of fats",
+        "C": "Producing insulin",
+        "D": "Absorbing oxygen"
+      },
+      "correct_answer": "B",
+      "explanation": "Bile salts facilitate lipid digestion and absorption through emulsification and micelle formation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 18,
+      "question": "Which electrolyte is a major component of ATP?",
+      "options": {
+        "A": "Chloride",
+        "B": "Sodium",
+        "C": "Phosphate",
+        "D": "Calcium"
+      },
+      "correct_answer": "C",
+      "explanation": "ATP contains phosphate groups that participate in cellular energy transfer.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 19,
+      "question": "What happens to phosphate as insulin-driven metabolism increases during refeeding?",
+      "options": {
+        "A": "Phosphate shifts into cells",
+        "B": "Phosphate becomes a protein",
+        "C": "Phosphate is converted into sodium",
+        "D": "Phosphate cannot change compartments"
+      },
+      "correct_answer": "A",
+      "explanation": "Increased cellular metabolism and insulin action can shift phosphate into cells.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_19.png"
+      ]
+    },
+    {
+      "id": 20,
+      "question": "Which electrolyte plays an important role in normal cardiac electrical activity?",
+      "options": {
+        "A": "Iron",
+        "B": "Iodine",
+        "C": "Fluoride",
+        "D": "Potassium"
+      },
+      "correct_answer": "D",
+      "explanation": "Potassium gradients are important for membrane potentials and cardiac electrical activity.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 21,
+      "question": "What is peristalsis?",
+      "options": {
+        "A": "Formation of red blood cells",
+        "B": "Coordinated muscular contractions that propel gastrointestinal contents",
+        "C": "Production of bile",
+        "D": "Filtration of blood in the kidneys"
+      },
+      "correct_answer": "B",
+      "explanation": "Peristalsis is coordinated smooth-muscle activity that moves material along the digestive tract.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 22,
+      "question": "Which term refers to accumulation of excess fluid in tissues?",
+      "options": {
+        "A": "Anemia",
+        "B": "Hypoglycemia",
+        "C": "Edema",
+        "D": "Jaundice"
+      },
+      "correct_answer": "C",
+      "explanation": "Edema describes excess interstitial fluid accumulation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 23,
+      "question": "What is a central aim of enhanced recovery after surgery programs?",
+      "options": {
+        "A": "Supporting recovery through coordinated evidence-based perioperative care",
+        "B": "Eliminating all follow-up assessments",
+        "C": "Keeping every patient immobile for a fixed period",
+        "D": "Using the same nutritional plan regardless of individual needs"
+      },
+      "correct_answer": "A",
+      "explanation": "Enhanced recovery programs integrate perioperative measures to support recovery and reduce complications.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

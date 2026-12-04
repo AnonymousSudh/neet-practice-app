@@ -1,0 +1,80 @@
+{
+  "chapter_id": 36,
+  "chapter_name": "Chronic Pancreatitis",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What pathological feature is characteristic of chronic pancreatitis?",
+      "options": {
+        "A": "Universal spontaneous regeneration without damage",
+        "B": "Absence of all pancreatic ducts at birth",
+        "C": "Enlargement of thyroid follicles",
+        "D": "Progressive fibrosis and loss of functional tissue"
+      },
+      "correct_answer": "D",
+      "explanation": "Chronic inflammation can lead to irreversible pancreatic structural damage.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What may result from pancreatic exocrine insufficiency?",
+      "options": {
+        "A": "Increased thyroid hormone production",
+        "B": "Impaired digestion of nutrients",
+        "C": "Improved kidney filtration in every case",
+        "D": "Increased visual acuity"
+      },
+      "correct_answer": "B",
+      "explanation": "Insufficient digestive enzyme secretion can impair digestion and nutrient absorption.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What does steatorrhea describe?",
+      "options": {
+        "A": "A low platelet count",
+        "B": "Excess fat in stool",
+        "C": "Air in pleural space",
+        "D": "Blood in urine"
+      },
+      "correct_answer": "B",
+      "explanation": "Steatorrhea is a manifestation of fat maldigestion or malabsorption.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which endocrine complication can develop in chronic pancreatitis?",
+      "options": {
+        "A": "Graves disease",
+        "B": "Primary hyperaldosteronism",
+        "C": "Diabetes mellitus",
+        "D": "Acromegaly"
+      },
+      "correct_answer": "C",
+      "explanation": "Pancreatic damage may reduce insulin production and cause diabetes.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which structural finding can be associated with chronic pancreatitis?",
+      "options": {
+        "A": "Pancreatic calcifications",
+        "B": "Corneal ulceration",
+        "C": "A fractured femur",
+        "D": "New thyroid follicles in the spleen"
+      },
+      "correct_answer": "A",
+      "explanation": "Calcifications may reflect longstanding pancreatic injury.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

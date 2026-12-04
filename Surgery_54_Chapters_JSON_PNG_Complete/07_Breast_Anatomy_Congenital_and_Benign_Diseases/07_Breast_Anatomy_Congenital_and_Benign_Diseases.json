@@ -1,0 +1,80 @@
+{
+  "chapter_id": 7,
+  "chapter_name": "Breast - Anatomy, Congenital and Benign Diseases",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which breast structure carries milk toward the nipple?",
+      "options": {
+        "A": "Intercostal nerves",
+        "B": "Lactiferous ducts",
+        "C": "Axillary arteries",
+        "D": "Cooper ligaments"
+      },
+      "correct_answer": "B",
+      "explanation": "Lactiferous ducts drain glandular lobules toward the nipple.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which benign breast lesion commonly occurs as a mobile solid mass in younger adults?",
+      "options": {
+        "A": "Invasive ductal carcinoma",
+        "B": "Angiosarcoma",
+        "C": "Paget disease",
+        "D": "Fibroadenoma"
+      },
+      "correct_answer": "D",
+      "explanation": "Fibroadenoma is a benign fibroepithelial lesion often presenting as a discrete mobile mass.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is mastitis?",
+      "options": {
+        "A": "A malignant bone tumor",
+        "B": "A congenital heart defect",
+        "C": "Absence of breast tissue",
+        "D": "Inflammation of breast tissue"
+      },
+      "correct_answer": "D",
+      "explanation": "Mastitis is inflammation of the breast and may be associated with infection.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is the function of Cooper ligaments?",
+      "options": {
+        "A": "Structural support of breast tissue",
+        "B": "Production of milk",
+        "C": "Secretion of thyroid hormone",
+        "D": "Lymphocyte maturation"
+      },
+      "correct_answer": "A",
+      "explanation": "These connective tissue structures contribute to the breast's supporting framework.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which term refers to accessory nipples?",
+      "options": {
+        "A": "Aplasia cutis",
+        "B": "Polydactyly",
+        "C": "Polythelia",
+        "D": "Athelia"
+      },
+      "correct_answer": "C",
+      "explanation": "Polythelia denotes the presence of additional nipples.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

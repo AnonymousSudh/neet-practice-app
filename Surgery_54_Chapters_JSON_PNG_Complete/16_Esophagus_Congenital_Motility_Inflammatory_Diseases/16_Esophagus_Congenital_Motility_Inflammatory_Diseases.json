@@ -1,0 +1,80 @@
+{
+  "chapter_id": 16,
+  "chapter_name": "Esophagus - Congenital, Motility & Inflammatory Diseases",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is achalasia characterized by?",
+      "options": {
+        "A": "Impaired lower esophageal sphincter relaxation and abnormal peristalsis",
+        "B": "Obstruction of the bile duct",
+        "C": "Excess gastric emptying in every case",
+        "D": "Inflammation of the appendix"
+      },
+      "correct_answer": "A",
+      "explanation": "Achalasia is an esophageal motility disorder involving impaired relaxation and peristaltic dysfunction.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What does esophageal atresia mean?",
+      "options": {
+        "A": "Congenital interruption of the esophageal lumen",
+        "B": "A kidney cyst",
+        "C": "Acquired gallbladder inflammation",
+        "D": "Abnormal colonic dilation"
+      },
+      "correct_answer": "A",
+      "explanation": "Atresia denotes absence of a continuous patent esophageal passage.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which test measures pressure and coordination in the esophagus?",
+      "options": {
+        "A": "Bone densitometry",
+        "B": "Mammography",
+        "C": "Electroencephalography",
+        "D": "Esophageal manometry"
+      },
+      "correct_answer": "D",
+      "explanation": "Manometry evaluates esophageal motor function by recording pressures.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which inflammatory condition is associated with eosinophil-rich esophageal infiltration?",
+      "options": {
+        "A": "Viral hepatitis",
+        "B": "Ulcerative colitis",
+        "C": "Acute cholecystitis",
+        "D": "Eosinophilic esophagitis"
+      },
+      "correct_answer": "D",
+      "explanation": "Eosinophilic esophagitis is an immune-mediated disorder of the esophagus.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does dysphagia mean?",
+      "options": {
+        "A": "Difficulty hearing",
+        "B": "Excessive sweating",
+        "C": "Difficulty swallowing",
+        "D": "Painful urination"
+      },
+      "correct_answer": "C",
+      "explanation": "Dysphagia refers to impaired passage of food or liquid during swallowing.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

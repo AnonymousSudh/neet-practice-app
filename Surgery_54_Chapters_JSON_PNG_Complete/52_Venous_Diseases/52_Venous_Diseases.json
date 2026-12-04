@@ -1,0 +1,80 @@
+{
+  "chapter_id": 52,
+  "chapter_name": "Venous Diseases",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is deep vein thrombosis?",
+      "options": {
+        "A": "Formation of a blood clot within a deep vein",
+        "B": "Formation of a gallstone",
+        "C": "An arterial wall dilation",
+        "D": "Inflammation of the thyroid"
+      },
+      "correct_answer": "A",
+      "explanation": "DVT is thrombosis within the deep venous system.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is a varicose vein?",
+      "options": {
+        "A": "A renal artery stone",
+        "B": "An abnormally dilated and tortuous superficial vein",
+        "C": "A normal lymph node",
+        "D": "A lung alveolus"
+      },
+      "correct_answer": "B",
+      "explanation": "Varicosities commonly reflect altered venous pressure and valve function.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is the role of valves in many limb veins?",
+      "options": {
+        "A": "Limit backward blood flow",
+        "B": "Filter urine",
+        "C": "Form bile",
+        "D": "Produce red blood cells"
+      },
+      "correct_answer": "A",
+      "explanation": "Venous valves help maintain directional return of blood toward the heart.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which complication can occur if part of a deep venous clot travels to the lungs?",
+      "options": {
+        "A": "Hypothyroidism",
+        "B": "Gastritis",
+        "C": "Appendicitis",
+        "D": "Pulmonary embolism"
+      },
+      "correct_answer": "D",
+      "explanation": "A thrombus can embolize through the venous circulation to the pulmonary arteries.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is venous stasis?",
+      "options": {
+        "A": "Excess thyroid hormone production",
+        "B": "Accelerated gastric digestion",
+        "C": "Air in a joint",
+        "D": "Sluggish venous blood flow"
+      },
+      "correct_answer": "D",
+      "explanation": "Stasis is reduced movement of blood and is one contributor to venous thrombosis risk.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

@@ -1,0 +1,80 @@
+{
+  "chapter_id": 9,
+  "chapter_name": "Investigations in Breast diseases",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which imaging modality uses low-dose X-rays to examine breast tissue?",
+      "options": {
+        "A": "Mammography",
+        "B": "Echocardiography",
+        "C": "Electroencephalography",
+        "D": "Spirometry"
+      },
+      "correct_answer": "A",
+      "explanation": "Mammography is an X-ray-based breast imaging method.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is a key benefit of breast ultrasound?",
+      "options": {
+        "A": "Distinguishing many cystic lesions from solid masses",
+        "B": "Measuring bone marrow activity directly",
+        "C": "Replacing every tissue diagnosis",
+        "D": "Determining blood type"
+      },
+      "correct_answer": "A",
+      "explanation": "Ultrasound characterizes lesions and can help distinguish fluid-filled from solid structures.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which sampling method retrieves a core of tissue for histological examination?",
+      "options": {
+        "A": "Pulse oximetry",
+        "B": "Electrocardiography",
+        "C": "Urinalysis",
+        "D": "Core needle biopsy"
+      },
+      "correct_answer": "D",
+      "explanation": "A tissue core preserves architecture for microscopic evaluation.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What does BI-RADS provide?",
+      "options": {
+        "A": "Standardized breast imaging assessment categories",
+        "B": "A thyroid hormone assay",
+        "C": "A kidney stone composition report",
+        "D": "A measure of cardiac output"
+      },
+      "correct_answer": "A",
+      "explanation": "BI-RADS standardizes terminology, assessment and reporting in breast imaging.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is meant by triple assessment of a breast lump?",
+      "options": {
+        "A": "Clinical assessment, imaging and tissue sampling when appropriate",
+        "B": "Three separate blood groups",
+        "C": "Three blood pressure measurements",
+        "D": "Three mammograms without examination"
+      },
+      "correct_answer": "A",
+      "explanation": "Triple assessment combines complementary clinical, radiological and pathological information.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

@@ -1,0 +1,80 @@
+{
+  "chapter_id": 28,
+  "chapter_name": "Benign Conditions of Liver",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is hepatic steatosis?",
+      "options": {
+        "A": "Air in the pleural cavity",
+        "B": "A malignant bone tumor",
+        "C": "Accumulation of fat within liver cells",
+        "D": "A bladder stone"
+      },
+      "correct_answer": "C",
+      "explanation": "Steatosis is intracellular accumulation of fat in hepatocytes.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is cirrhosis characterized by?",
+      "options": {
+        "A": "An isolated skin rash",
+        "B": "Fibrosis with distortion of normal liver architecture",
+        "C": "A normal increase in bile production",
+        "D": "A congenital absence of the spleen"
+      },
+      "correct_answer": "B",
+      "explanation": "Cirrhosis involves chronic fibrosis and regenerative nodules.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is portal hypertension?",
+      "options": {
+        "A": "Low pressure in the urinary bladder",
+        "B": "A thyroid hormone deficiency",
+        "C": "Elevated pressure in the portal venous system",
+        "D": "Increased intracranial pressure alone"
+      },
+      "correct_answer": "C",
+      "explanation": "Portal hypertension reflects increased pressure within the venous system draining to the liver.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is ascites?",
+      "options": {
+        "A": "Air in the pleural cavity",
+        "B": "A gastric polyp",
+        "C": "Abnormal fluid accumulation in the peritoneal cavity",
+        "D": "Blood in a joint"
+      },
+      "correct_answer": "C",
+      "explanation": "Ascites can arise from liver disease and several other conditions.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which hepatic cells are major contributors to collagen deposition during liver fibrosis?",
+      "options": {
+        "A": "Hepatic stellate cells",
+        "B": "Thyroid C cells",
+        "C": "Osteoclasts",
+        "D": "Pancreatic alpha cells"
+      },
+      "correct_answer": "A",
+      "explanation": "Activated stellate cells contribute to extracellular matrix accumulation in chronic liver injury.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

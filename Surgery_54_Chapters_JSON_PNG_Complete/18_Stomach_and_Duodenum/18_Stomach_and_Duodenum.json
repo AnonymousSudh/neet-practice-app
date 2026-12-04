@@ -1,0 +1,80 @@
+{
+  "chapter_id": 18,
+  "chapter_name": "Stomach and Duodenum",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which cells secrete gastric hydrochloric acid?",
+      "options": {
+        "A": "Pancreatic beta cells",
+        "B": "Chief cells",
+        "C": "Goblet cells",
+        "D": "Parietal cells"
+      },
+      "correct_answer": "D",
+      "explanation": "Parietal cells produce hydrochloric acid and intrinsic factor.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which bacterium is strongly associated with peptic ulcer disease?",
+      "options": {
+        "A": "Helicobacter pylori",
+        "B": "Neisseria gonorrhoeae",
+        "C": "Staphylococcus epidermidis",
+        "D": "Clostridium tetani"
+      },
+      "correct_answer": "A",
+      "explanation": "H. pylori infection is an established cause of gastric and duodenal ulcer disease.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which part of the gastrointestinal tract immediately follows the stomach?",
+      "options": {
+        "A": "Duodenum",
+        "B": "Jejunum",
+        "C": "Cecum",
+        "D": "Ileum"
+      },
+      "correct_answer": "A",
+      "explanation": "The duodenum is the first segment of the small intestine.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which hormone stimulates gastric acid secretion?",
+      "options": {
+        "A": "Erythropoietin",
+        "B": "Gastrin",
+        "C": "Calcitonin",
+        "D": "Aldosterone"
+      },
+      "correct_answer": "B",
+      "explanation": "Gastrin promotes gastric acid secretion, partly through histamine-mediated pathways.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does melena usually describe?",
+      "options": {
+        "A": "Clear urine",
+        "B": "Dark tarry stool from digested blood",
+        "C": "Pale skin alone",
+        "D": "Bile-stained tears"
+      },
+      "correct_answer": "B",
+      "explanation": "Melena can occur when blood is digested during transit through the gastrointestinal tract.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

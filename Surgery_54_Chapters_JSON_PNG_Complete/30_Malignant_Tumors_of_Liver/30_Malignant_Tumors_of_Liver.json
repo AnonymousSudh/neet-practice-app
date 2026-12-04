@@ -1,0 +1,80 @@
+{
+  "chapter_id": 30,
+  "chapter_name": "Malignant Tumors of Liver",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which primary liver malignancy arises from hepatocytes?",
+      "options": {
+        "A": "Hepatocellular carcinoma",
+        "B": "Cholangiocarcinoma",
+        "C": "Gastric lymphoma",
+        "D": "Renal cell carcinoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Hepatocellular carcinoma originates from liver parenchymal cells.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which primary malignancy originates from biliary epithelium?",
+      "options": {
+        "A": "Cholangiocarcinoma",
+        "B": "Osteosarcoma",
+        "C": "Melanoma",
+        "D": "Hepatocellular carcinoma"
+      },
+      "correct_answer": "A",
+      "explanation": "Cholangiocarcinoma arises from bile duct epithelial cells.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which chronic infection is a recognized risk factor for hepatocellular carcinoma?",
+      "options": {
+        "A": "Rhinovirus",
+        "B": "Hepatitis B virus",
+        "C": "Rotavirus",
+        "D": "Influenza virus"
+      },
+      "correct_answer": "B",
+      "explanation": "Chronic hepatitis B infection increases hepatocellular carcinoma risk.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which serum marker may be elevated in hepatocellular carcinoma?",
+      "options": {
+        "A": "TSH",
+        "B": "Alpha-fetoprotein",
+        "C": "Troponin",
+        "D": "Creatine kinase"
+      },
+      "correct_answer": "B",
+      "explanation": "AFP may be elevated in HCC, but a normal result does not exclude it.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which childhood malignancy originates primarily in the liver?",
+      "options": {
+        "A": "Medulloblastoma",
+        "B": "Retinoblastoma",
+        "C": "Wilms tumor",
+        "D": "Hepatoblastoma"
+      },
+      "correct_answer": "D",
+      "explanation": "Hepatoblastoma is an embryonal liver malignancy that predominantly affects young children.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

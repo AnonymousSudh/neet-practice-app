@@ -1,0 +1,80 @@
+{
+  "chapter_id": 15,
+  "chapter_name": "The Adrenals",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which adrenal region produces aldosterone?",
+      "options": {
+        "A": "Zona reticularis",
+        "B": "Zona glomerulosa",
+        "C": "Medulla",
+        "D": "Zona fasciculata"
+      },
+      "correct_answer": "B",
+      "explanation": "The zona glomerulosa produces mineralocorticoids, including aldosterone.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which adrenal hormone is a glucocorticoid?",
+      "options": {
+        "A": "Cortisol",
+        "B": "Calcitonin",
+        "C": "Insulin",
+        "D": "Epinephrine"
+      },
+      "correct_answer": "A",
+      "explanation": "Cortisol regulates metabolic and stress-related processes.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is a pheochromocytoma derived from?",
+      "options": {
+        "A": "Thyroid follicular cells",
+        "B": "Pancreatic beta cells",
+        "C": "Adrenal medullary chromaffin cells",
+        "D": "Hepatic stellate cells"
+      },
+      "correct_answer": "C",
+      "explanation": "Pheochromocytomas arise from catecholamine-producing chromaffin cells.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is Conn syndrome associated with?",
+      "options": {
+        "A": "Insulin deficiency",
+        "B": "Primary aldosterone excess",
+        "C": "Thyroxine deficiency",
+        "D": "Parathyroid hormone excess"
+      },
+      "correct_answer": "B",
+      "explanation": "Primary hyperaldosteronism can cause hypertension and abnormalities of potassium balance.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which term describes chronic primary adrenal insufficiency?",
+      "options": {
+        "A": "Graves disease",
+        "B": "Crohn disease",
+        "C": "Hirschsprung disease",
+        "D": "Addison disease"
+      },
+      "correct_answer": "D",
+      "explanation": "Addison disease involves inadequate adrenal cortical hormone production.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

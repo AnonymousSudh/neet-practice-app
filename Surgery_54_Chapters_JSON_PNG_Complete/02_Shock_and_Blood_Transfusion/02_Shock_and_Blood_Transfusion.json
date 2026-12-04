@@ -1,0 +1,80 @@
+{
+  "chapter_id": 2,
+  "chapter_name": "Shock and Blood Transfusion",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which form of shock results primarily from a failure of the heart as a pump?",
+      "options": {
+        "A": "Obstructive shock",
+        "B": "Hypovolemic shock",
+        "C": "Distributive shock",
+        "D": "Cardiogenic shock"
+      },
+      "correct_answer": "D",
+      "explanation": "Cardiogenic shock reflects inadequate cardiac output caused by impaired pumping.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What is the characteristic circulatory disturbance in distributive shock?",
+      "options": {
+        "A": "Abnormal vascular tone and distribution of blood flow",
+        "B": "Excess red cell production",
+        "C": "Isolated lymphatic obstruction",
+        "D": "Increased bone density"
+      },
+      "correct_answer": "A",
+      "explanation": "Distributive shock involves abnormal vascular regulation and impaired effective tissue perfusion.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which blood component primarily restores oxygen-carrying capacity?",
+      "options": {
+        "A": "Fresh frozen plasma",
+        "B": "Platelet concentrate",
+        "C": "Albumin",
+        "D": "Packed red blood cells"
+      },
+      "correct_answer": "D",
+      "explanation": "Red cells carry hemoglobin, which transports oxygen.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "What is the main hemostatic role of platelets?",
+      "options": {
+        "A": "Production of hemoglobin",
+        "B": "Transport of carbon dioxide in plasma",
+        "C": "Formation of the initial platelet plug",
+        "D": "Synthesis of bile salts"
+      },
+      "correct_answer": "C",
+      "explanation": "Platelet adhesion and aggregation contribute to primary hemostasis.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What does an elevated blood lactate sometimes suggest in a patient with circulatory failure?",
+      "options": {
+        "A": "A specific blood group",
+        "B": "Impaired tissue perfusion or altered metabolism",
+        "C": "Normal renal function in every case",
+        "D": "Complete absence of inflammation"
+      },
+      "correct_answer": "B",
+      "explanation": "Lactate can rise during hypoperfusion and other metabolic disturbances; it is not specific by itself.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

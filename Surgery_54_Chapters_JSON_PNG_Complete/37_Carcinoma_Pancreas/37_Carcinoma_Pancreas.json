@@ -1,0 +1,80 @@
+{
+  "chapter_id": 37,
+  "chapter_name": "Carcinoma Pancreas",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which histological type accounts for most pancreatic cancers?",
+      "options": {
+        "A": "Retinoblastoma",
+        "B": "Osteosarcoma",
+        "C": "Basal cell carcinoma",
+        "D": "Pancreatic ductal adenocarcinoma"
+      },
+      "correct_answer": "D",
+      "explanation": "Ductal adenocarcinoma is the dominant form of pancreatic malignancy.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which pancreatic region lies closest to the distal common bile duct?",
+      "options": {
+        "A": "Left adrenal cortex",
+        "B": "Splenic hilum alone",
+        "C": "Head",
+        "D": "Tail"
+      },
+      "correct_answer": "C",
+      "explanation": "The distal bile duct runs in close relation to the pancreatic head.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "Which symptom may develop when a pancreatic head tumor obstructs biliary drainage?",
+      "options": {
+        "A": "Joint dislocation",
+        "B": "Myopia",
+        "C": "Hearing loss",
+        "D": "Jaundice"
+      },
+      "correct_answer": "D",
+      "explanation": "Biliary obstruction may cause bilirubin accumulation and jaundice.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which serum marker is sometimes used in pancreatic cancer monitoring?",
+      "options": {
+        "A": "TSH",
+        "B": "Troponin",
+        "C": "CA 19-9",
+        "D": "Insulin in all cases"
+      },
+      "correct_answer": "C",
+      "explanation": "CA 19-9 may support assessment and follow-up but is not a standalone diagnostic test.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which imaging method can provide detailed cross-sectional assessment of pancreatic tumor anatomy?",
+      "options": {
+        "A": "Electrocardiography",
+        "B": "Audiometry",
+        "C": "Spirometry",
+        "D": "Contrast-enhanced CT"
+      },
+      "correct_answer": "D",
+      "explanation": "Cross-sectional CT helps evaluate tumor extent and relationships to adjacent structures.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

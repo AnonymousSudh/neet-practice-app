@@ -1,0 +1,28 @@
+SURGERY PRACTICE BANK — JSON + PNG INTEGRATION
+
+CONTENTS
+54 chapter folders; each contains a JSON file, images/ folder, and a short README.
+288 original practice MCQs (23 in Chapter 1; 5 in each of Chapters 2–54).
+57 PNG assets (4 existing diagrams in Chapter 1 and 1 new explanation concept map in each remaining chapter).
+This is not a verbatim or complete conversion of the published book. Images are original educational schematics; they are not scans from the book. Clinical content has not been independently reviewed.
+
+UPLOAD / IMPORT
+1. Extract this ZIP.
+2. Upload each chapter directory, preserving the JSON and images/ folder together. For example, place all chapter folders under public/question-bank/ in a Next.js app, or store them together in your own asset service.
+3. Read each JSON with the backend importer. Validate chapter_id, chapter_name, total_questions, and questions. Each question has id (integer), question, options (A-D), correct_answer (A-D), explanation, question_image (relative path or null), and explanation_images (array of relative paths). IDs are unique within a chapter, not globally; use chapter_id + id as the composite key.
+4. Store answers and explanations server-side. The exam endpoint should return only question, id, options and question_image; reveal answers and explanations after submission. Do not publicly expose the full answer-containing JSON in a production exam: the public folder example is for development/assets only. Store production JSON privately and publish only authorized images or signed URLs.
+5. Resolve image paths relative to their chapter folder, not the website root. Render the question image only if non-null; render explanation_images after submission.
+6. If your importer only accepts a JSON upload, modify it to accept a ZIP or separately upload PNGs and persist the chapter asset base URL. Relative paths alone cannot upload image bytes.
+
+EXAMPLE JAVASCRIPT (client display; not a complete backend)
+const assetUrl = (chapterBaseUrl, path) => path ? new URL(path, chapterBaseUrl.endsWith('/') ? chapterBaseUrl : chapterBaseUrl + '/').href : null;
+// chapterBaseUrl must be an absolute URL for the matching chapter folder.
+// Example: https://your-site.example/question-bank/01_Fluids_Electrolytes_Nutrition/
+// React: {question.question_image && <img src={assetUrl(base, question.question_image)} alt="Question diagram" />}
+// After submission: {result.explanation_images.map((p, i) => <img key={i} src={assetUrl(base,p)} alt="Explanation diagram" />)}
+
+SCORING
+Compare the submitted option key with correct_answer on the server; award points according to your exam rules. Do not shuffle option keys without remapping the correct answer.
+
+VALIDATION
+All JSON files parse, option keys and correct answers are valid, question counts match, and all referenced PNG files exist and decode. Actual website integration has not been tested because its import code/schema was not provided.

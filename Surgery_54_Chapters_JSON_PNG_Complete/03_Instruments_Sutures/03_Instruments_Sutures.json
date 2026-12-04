@@ -1,0 +1,80 @@
+{
+  "chapter_id": 3,
+  "chapter_name": "Instruments & Sutures",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which instrument is designed for holding a surgical needle?",
+      "options": {
+        "A": "Needle holder",
+        "B": "Retractor",
+        "C": "Suction cannula",
+        "D": "Skin hook"
+      },
+      "correct_answer": "A",
+      "explanation": "A needle holder securely grips the needle during suturing.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What distinguishes absorbable sutures from nonabsorbable sutures?",
+      "options": {
+        "A": "They cannot be used in tissue",
+        "B": "They progressively lose strength and are broken down in tissue",
+        "C": "They are always made of metal",
+        "D": "They never cause a tissue response"
+      },
+      "correct_answer": "B",
+      "explanation": "Absorbable sutures degrade over time, with the rate depending on their material.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is the general purpose of a surgical retractor?",
+      "options": {
+        "A": "To measure blood glucose",
+        "B": "To sterilize instruments",
+        "C": "To detect electrical activity",
+        "D": "To hold tissues away from the operative field"
+      },
+      "correct_answer": "D",
+      "explanation": "Retractors improve exposure by holding tissues aside.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which term describes a suture made from a single filament?",
+      "options": {
+        "A": "Stapled mesh",
+        "B": "Woven dressing",
+        "C": "Monofilament",
+        "D": "Braided multifilament"
+      },
+      "correct_answer": "C",
+      "explanation": "Monofilament sutures consist of one strand rather than several braided strands.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "What is the primary purpose of a surgical hemostat?",
+      "options": {
+        "A": "To grasp and temporarily compress tissue or vessels",
+        "B": "To deliver anesthesia",
+        "C": "To measure blood pressure",
+        "D": "To magnify a microscopic image"
+      },
+      "correct_answer": "A",
+      "explanation": "Hemostats are grasping instruments commonly used for temporary hemostasis.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

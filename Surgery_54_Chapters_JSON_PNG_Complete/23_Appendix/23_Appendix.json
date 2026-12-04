@@ -1,0 +1,80 @@
+{
+  "chapter_id": 23,
+  "chapter_name": "Appendix",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Where does the vermiform appendix arise?",
+      "options": {
+        "A": "Duodenum",
+        "B": "Stomach",
+        "C": "Cecum",
+        "D": "Sigmoid colon"
+      },
+      "correct_answer": "C",
+      "explanation": "The appendix is a narrow tubular structure attached to the cecum.",
+      "question_image": null,
+      "explanation_images": [
+        "images/explanation_01.png"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which tissue is especially prominent in the appendix?",
+      "options": {
+        "A": "Cardiac muscle",
+        "B": "Cartilage",
+        "C": "Thyroid follicles",
+        "D": "Lymphoid tissue"
+      },
+      "correct_answer": "D",
+      "explanation": "The appendix contains gut-associated lymphoid tissue.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 3,
+      "question": "What is appendicitis?",
+      "options": {
+        "A": "Inflammation of the kidney",
+        "B": "Inflammation of the gallbladder",
+        "C": "Inflammation of the parotid gland",
+        "D": "Inflammation of the appendix"
+      },
+      "correct_answer": "D",
+      "explanation": "Appendicitis is inflammation of the vermiform appendix.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 4,
+      "question": "Which arterial system supplies the appendix through the appendicular artery?",
+      "options": {
+        "A": "Ileocolic branch of the superior mesenteric artery",
+        "B": "Inferior thyroid artery",
+        "C": "Left gastric artery",
+        "D": "Splenic artery"
+      },
+      "correct_answer": "A",
+      "explanation": "The appendicular artery typically arises from the ileocolic arterial supply.",
+      "question_image": null,
+      "explanation_images": []
+    },
+    {
+      "id": 5,
+      "question": "Which anatomical position is a common variant of the appendix?",
+      "options": {
+        "A": "Retrocecal",
+        "B": "Intracranial",
+        "C": "Intraventricular",
+        "D": "Intrathoracic in normal anatomy"
+      },
+      "correct_answer": "A",
+      "explanation": "A retrocecal appendix lies behind the cecum.",
+      "question_image": null,
+      "explanation_images": []
+    }
+  ],
+  "content_type": "original_practice_questions"
+}

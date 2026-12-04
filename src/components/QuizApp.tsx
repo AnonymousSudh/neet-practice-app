@@ -2,18 +2,28 @@
 
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import type { ChapterData, OptionKey, QuizMode } from '@/types/quiz';
+import type { ChapterSummary } from '@/lib/chapters';
 import SplashScreen from '@/splash/SplashScreen';
 
 interface QuizAppProps {
   initialData: ChapterData;
+  chapters?: ChapterSummary[];
+  initialSlug?: string;
 }
 
 const OPTION_KEYS: OptionKey[] = ['A', 'B', 'C', 'D'];
 
-export default function QuizApp({ initialData }: QuizAppProps) {
+export default function QuizApp({ initialData, chapters = [], initialSlug }: QuizAppProps) {
   const [showSplash, setShowSplash] = useState(true);
+  const [view, setView] = useState<'home' | 'setup' | 'quiz'>(chapters.length > 0 ? 'home' : 'quiz');
   const [chapter, setChapter] = useState<ChapterData>(initialData);
+  const [activeSlug, setActiveSlug] = useState<string | undefined>(initialSlug);
+  const [showChapterDrawer, setShowChapterDrawer] = useState(false);
+  const [chapterSearch, setChapterSearch] = useState('');
+  const [loadingChapter, setLoadingChapter] = useState(false);
   const [mode, setMode] = useState<QuizMode>('practice');
+  const [examMinutes, setExamMinutes] = useState<number>(30);
+  const [remainingSeconds, setRemainingSeconds] = useState<number>(30 * 60);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, OptionKey>>({});
   const [flagged, setFlagged] = useState<Record<number, boolean>>({});
@@ -28,14 +38,21 @@ export default function QuizApp({ initialData }: QuizAppProps) {
   const currentQuestion = questions[currentIndex];
   const totalQuestions = questions.length;
 
-  // Timer for exam mode
+  // Countdown timer for exam mode
   useEffect(() => {
-    if (mode !== 'exam' || examSubmitted || showSummary) return;
+    if (view !== 'quiz' || mode !== 'exam' || examSubmitted || showSummary) return;
     const timer = setInterval(() => {
-      setElapsedSeconds((prev) => prev + 1);
+      setRemainingSeconds((prev) => {
+        if (prev <= 1) {
+          setExamSubmitted(true);
+          setShowSummary(true);
+          return 0;
+        }
+        return prev - 1;
+      });
     }, 1000);
     return () => clearInterval(timer);
-  }, [mode, examSubmitted, showSummary]);
+  }, [view, mode, examSubmitted, showSummary]);
 
   const formatTime = (secs: number) => {
     const mins = Math.floor(secs / 60);
@@ -50,8 +67,28 @@ export default function QuizApp({ initialData }: QuizAppProps) {
     setExamSubmitted(false);
     setShowSummary(false);
     setElapsedSeconds(0);
+    setRemainingSeconds(examMinutes * 60);
     if (newMode) setMode(newMode);
-  }, []);
+  }, [examMinutes]);
+
+  const handleSelectChapter = async (slug: string) => {
+    setLoadingChapter(true);
+    setUploadError(null);
+    try {
+      const res = await fetch(`/api/chapters/${encodeURIComponent(slug)}`);
+      if (!res.ok) throw new Error('Failed to load chapter');
+      const data = (await res.json()) as ChapterData;
+      setChapter(data);
+      setActiveSlug(slug);
+      setShowChapterDrawer(false);
+      setView('setup');
+      resetQuiz();
+    } catch {
+      setUploadError('Could not load selected chapter.');
+    } finally {
+      setLoadingChapter(false);
+    }
+  };
 
   const handleSelectOption = useCallback(
     (option: OptionKey) => {
@@ -130,6 +167,203 @@ export default function QuizApp({ initialData }: QuizAppProps) {
     resetQuiz('practice');
   };
 
+  const startQuiz = () => {
+    setAnswers({});
+    setFlagged({});
+    setCurrentIndex(0);
+    setExamSubmitted(false);
+    setShowSummary(false);
+    setRemainingSeconds(examMinutes * 60);
+    setView('quiz');
+  };
+
+  if (view === 'home' && chapters.length > 0) {
+    const filteredChapters = chapters.filter(
+      (c) =>
+        c.chapter_name.toLowerCase().includes(chapterSearch.toLowerCase()) ||
+        String(c.chapter_id).includes(chapterSearch.trim())
+    );
+
+    return (
+      <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col overflow-x-hidden">
+        {showSplash && <SplashScreen onContinue={() => setShowSplash(false)} />}
+
+        <header className="sticky top-0 z-20 bg-white border-b border-slate-200 shadow-xs">
+          <div className="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h1 className="text-xl font-bold text-slate-900 tracking-tight">
+                Surgery Test Series
+              </h1>
+              <p className="text-xs text-slate-500">
+                {chapters.length} Chapters • Select a chapter to begin
+              </p>
+            </div>
+
+            <div className="flex items-center gap-2">
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept=".json,application/json"
+                className="hidden"
+                onChange={(e) => {
+                  const file = e.target.files?.[0];
+                  if (file) {
+                    handleFileUpload(file);
+                    setView('setup');
+                  }
+                  e.target.value = '';
+                }}
+              />
+              <button
+                onClick={() => fileInputRef.current?.click()}
+                className="px-3.5 py-2 text-xs font-medium rounded-lg border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 transition cursor-pointer"
+              >
+                Load Custom JSON
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main className="max-w-6xl mx-auto w-full px-4 py-6 flex-1">
+          <div className="mb-5">
+            <input
+              type="text"
+              value={chapterSearch}
+              onChange={(e) => setChapterSearch(e.target.value)}
+              placeholder="Search chapters by name or number..."
+              className="w-full max-w-md px-4 py-2.5 text-sm rounded-xl border border-slate-200 bg-white shadow-xs focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            />
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {filteredChapters.map((c) => (
+              <button
+                key={c.slug}
+                disabled={loadingChapter}
+                onClick={() => handleSelectChapter(c.slug)}
+                className="text-left bg-white rounded-2xl border border-slate-200 p-5 shadow-xs hover:border-indigo-400 hover:shadow-md transition flex flex-col justify-between gap-3 cursor-pointer"
+              >
+                <div>
+                  <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                    Chapter {c.chapter_id}
+                  </span>
+                  <h2 className="mt-2.5 text-base font-bold text-slate-900 leading-snug">
+                    {c.chapter_name}
+                  </h2>
+                </div>
+                <div className="flex items-center justify-between pt-3 border-t border-slate-100 text-xs text-slate-500">
+                  <span className="font-semibold text-slate-700">
+                    {c.total_questions} Questions
+                  </span>
+                  <span className="text-indigo-600 font-semibold">Start →</span>
+                </div>
+              </button>
+            ))}
+          </div>
+        </main>
+      </div>
+    );
+  }
+
+  if (view === 'setup') {
+    return (
+      <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col items-center justify-center p-4">
+        {showSplash && <SplashScreen onContinue={() => setShowSplash(false)} />}
+
+        <div className="max-w-lg w-full bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
+          {chapters.length > 0 && (
+            <button
+              onClick={() => setView('home')}
+              className="text-xs font-semibold text-indigo-600 hover:underline mb-4 cursor-pointer"
+            >
+              ← Back to All Chapters
+            </button>
+          )}
+
+          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200">
+            Chapter {chapter.chapter_id}
+          </span>
+          <h1 className="mt-2 text-2xl font-bold text-slate-900">{chapter.chapter_name}</h1>
+
+          <div className="mt-4 p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between">
+            <span className="text-sm text-slate-600 font-medium">Total Questions</span>
+            <span className="text-xl font-bold text-indigo-700">{totalQuestions}</span>
+          </div>
+
+          <div className="mt-5">
+            <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+              Select Mode
+            </label>
+            <div className="grid grid-cols-2 gap-3">
+              <button
+                onClick={() => setMode('practice')}
+                className={`p-3.5 rounded-xl border-2 text-left transition cursor-pointer ${
+                  mode === 'practice'
+                    ? 'border-indigo-600 bg-indigo-50/70'
+                    : 'border-slate-200 hover:border-slate-300'
+                }`}
+              >
+                <div className="text-sm font-bold text-slate-900">Practice Mode</div>
+                <div className="text-xs text-slate-500 mt-0.5">Instant answers & no timer</div>
+              </button>
+
+              <button
+                onClick={() => setMode('exam')}
+                className={`p-3.5 rounded-xl border-2 text-left transition cursor-pointer ${
+                  mode === 'exam'
+                    ? 'border-indigo-600 bg-indigo-50/70'
+                    : 'border-slate-200 hover:border-slate-300'
+                }`}
+              >
+                <div className="text-sm font-bold text-slate-900">Exam Mode</div>
+                <div className="text-xs text-slate-500 mt-0.5">Timed test, results at end</div>
+              </button>
+            </div>
+          </div>
+
+          {mode === 'exam' && (
+            <div className="mt-5">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+                Exam Time Limit (Minutes)
+              </label>
+              <div className="flex flex-wrap gap-2 mb-3">
+                {[15, 30, 45, 60].map((mins) => (
+                  <button
+                    key={mins}
+                    onClick={() => setExamMinutes(mins)}
+                    className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer ${
+                      examMinutes === mins
+                        ? 'bg-indigo-600 text-white border-indigo-600'
+                        : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+                    }`}
+                  >
+                    {mins} min
+                  </button>
+                ))}
+              </div>
+              <input
+                type="number"
+                min={1}
+                max={300}
+                value={examMinutes}
+                onChange={(e) => setExamMinutes(Math.max(1, Number(e.target.value) || 1))}
+                className="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                placeholder="Custom minutes"
+              />
+            </div>
+          )}
+
+          <button
+            onClick={startQuiz}
+            className="mt-6 w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-sm transition cursor-pointer"
+          >
+            Start {mode === 'exam' ? `Exam (${examMinutes} min)` : 'Practice'} →
+          </button>
+        </div>
+      </div>
+    );
+  }
+
   if (!currentQuestion) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50 p-6">
@@ -179,9 +413,19 @@ export default function QuizApp({ initialData }: QuizAppProps) {
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
-                Exam {mode === 'exam' && `(${formatTime(elapsedSeconds)})`}
+                Exam {mode === 'exam' && `(${formatTime(remainingSeconds)})`}
               </button>
             </div>
+
+            {/* Test Series Chapters */}
+            {chapters.length > 0 && (
+              <button
+                onClick={() => setView('home')}
+                className="px-3 py-1.5 text-xs font-medium rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 transition cursor-pointer"
+              >
+                ← Chapters
+              </button>
+            )}
 
             {/* Load JSON */}
             <input
@@ -550,6 +794,76 @@ export default function QuizApp({ initialData }: QuizAppProps) {
           </div>
         )}
       </main>
+
+      {/* Test Series Chapter Drawer */}
+      {showChapterDrawer && (
+        <div
+          onClick={() => setShowChapterDrawer(false)}
+          className="fixed inset-0 z-40 bg-black/50 backdrop-blur-xs flex justify-end"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-md bg-white h-full shadow-2xl flex flex-col"
+          >
+            <div className="p-4 border-b border-slate-200 flex items-center justify-between">
+              <div>
+                <h2 className="text-base font-bold text-slate-900">Surgery Test Series</h2>
+                <p className="text-xs text-slate-500">{chapters.length} chapters available</p>
+              </div>
+              <button
+                onClick={() => setShowChapterDrawer(false)}
+                className="w-8 h-8 rounded-lg hover:bg-slate-100 text-slate-500 font-bold cursor-pointer"
+              >
+                ×
+              </button>
+            </div>
+
+            <div className="p-3 border-b border-slate-100">
+              <input
+                type="text"
+                value={chapterSearch}
+                onChange={(e) => setChapterSearch(e.target.value)}
+                placeholder="Search chapters..."
+                className="w-full px-3 py-2 text-sm rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              />
+            </div>
+
+            <div className="flex-1 overflow-y-auto p-3 space-y-1.5">
+              {chapters
+                .filter(
+                  (c) =>
+                    c.chapter_name.toLowerCase().includes(chapterSearch.toLowerCase()) ||
+                    String(c.chapter_id).includes(chapterSearch.trim())
+                )
+                .map((c) => {
+                  const isActive = c.slug === activeSlug;
+                  return (
+                    <button
+                      key={c.slug}
+                      disabled={loadingChapter}
+                      onClick={() => handleSelectChapter(c.slug)}
+                      className={`w-full text-left p-3 rounded-xl border transition flex items-center justify-between gap-3 cursor-pointer ${
+                        isActive
+                          ? 'bg-indigo-50 border-indigo-300 text-indigo-900'
+                          : 'bg-white border-slate-200 hover:bg-slate-50 text-slate-800'
+                      }`}
+                    >
+                      <div className="min-w-0">
+                        <div className="text-xs font-semibold text-indigo-600">
+                          Chapter {c.chapter_id}
+                        </div>
+                        <div className="text-sm font-medium truncate">{c.chapter_name}</div>
+                      </div>
+                      <span className="shrink-0 text-xs px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 font-medium">
+                        {c.total_questions} Qs
+                      </span>
+                    </button>
+                  );
+                })}
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Image Zoom Modal */}
       {zoomedImage && (
